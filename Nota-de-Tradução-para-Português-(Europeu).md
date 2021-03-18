@@ -1,0 +1,1 @@
+Para a elaboração da tradução tivemos em linha de conta as indicações da autora, mantendo a presente versão o mais fiel possível do original. A versão portuguesa foi escrita mediante o anterior acordo ortográfico e sem recurso à revisão por serviços de tradução profissionais, pelo que pedimos ao leitor que entenda, caso encontre algum erro tipográfico ou semântico.
