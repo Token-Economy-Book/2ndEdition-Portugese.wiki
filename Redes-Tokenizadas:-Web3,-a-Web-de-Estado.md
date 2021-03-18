@@ -82,18 +82,17 @@ Para o utilizador comum, as aplicações descentralizadas precisam ser vistas e 
 
 ### Resumo do Capítulo
 
+_A Internet que temos hoje está avariada. Não controlamos os nossos dados, nem temos uma camada nativa de compensação de valores. Cada vez que interagimos através da Internet, cópias dos nossos dados são enviados para o servidor de um fornecedor de serviços, e cada vez que isso acontece, perdemos o controlo sobre os nossos dados. Isto levanta, obviamente, questões de confiança. \
 ~  \
-_A Internet que temos hoje está avariada. Não controlamos os nossos dados, nem temos uma camada nativa de compensação de valores. Cada vez que interagimos através da Internet, cópias dos nossos dados são enviados para o servidor de um fornecedor de serviços, e cada vez que isso acontece, perdemos o controlo sobre os nossos dados. Isto levanta, obviamente, questões de confiança.
+_A Internet que usamos hoje armazena e gere dados nos servidores de instituições confiáveis. Na Web3 os dados são armazenados em várias cópias de uma rede P2P, e as regras de gestão são formalizadas no protocolo e garantidas por maioria de consenso de todos os participantes da rede, muitas vezes (mas nem sempre) incentivado com um token de rede para suas actividades. \
 ~  \
-_A Internet que usamos hoje armazena e gere dados nos servidores de instituições confiáveis. Na Web3 os dados são armazenados em várias cópias de uma rede P2P, e as regras de gestão são formalizadas no protocolo e garantidas por maioria de consenso de todos os participantes da rede, muitas vezes (mas nem sempre) incentivado com um token de rede para suas actividades.
+_Na Web3, o estado da rede (representada pela ledger de todas as transacções registadas) é mantido colectivamente, o que garante a sua imutabilidade e segurança. \
 ~  \
-_Na Web3, o estado da rede (representada pela ledger de todas as transacções registadas) é mantido colectivamente, o que garante a sua imutabilidade e segurança.
+_Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de back-end, introduzindo uma camada de Estado universal. É um conjunto de protocolos liderados por uma rede blockchain ou ledger distribuída similar, que pretende reinventar como a Internet é conectada na infraestrutura. A Web3 combina as funções do sistema da Internet com as funções do sistema de computadores. \
 ~  \
-_Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de back-end, introduzindo uma camada de Estado universal. É um conjunto de protocolos liderados por uma rede blockchain ou ledger distribuída similar, que pretende reinventar como a Internet é conectada na infraestrutura. A Web3 combina as funções do sistema da Internet com as funções do sistema de computadores.
+_Ao contrário das aplicações centralizadas que funcionam num único computador, as aplicações descentralizadas funcionam numa rede P2P de computadores. Existem desde o advento das redes P2P. Aplicações descentralizadas não precisam necessariamente de correr em cima de uma rede blockchain.  \
 ~  \
-_Ao contrário das aplicações centralizadas que funcionam num único computador, as aplicações descentralizadas funcionam numa rede P2P de computadores. Existem desde o advento das redes P2P. Aplicações descentralizadas não precisam necessariamente de correr em cima de uma rede blockchain. 
-~  \
-_Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele usa as mesmas tecnologias para renderizar uma página web ou um aplicativo móvel (como HTML, CSS, Javascript), mas comunica-se com uma rede blockchain em vez de um servidor e, no caso de redes de contractos inteligentes, através dos chamados “smart contracts”. A carteira também gerencia o par de chaves público-privadas e o endereço blockchain, para fornecer uma identidade única para os nós da rede e permitir que eles interajam com a rede.
+_Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele usa as mesmas tecnologias para renderizar uma página web ou um aplicativo móvel (como HTML, CSS, Javascript), mas comunica-se com uma rede blockchain em vez de um servidor e, no caso de redes de contractos inteligentes, através dos chamados “smart contracts”. A carteira também gerencia o par de chaves público-privadas e o endereço blockchain, para fornecer uma identidade única para os nós da rede e permitir que eles interajam com a rede. \
 ~  \
 
 
