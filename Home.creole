@@ -7,103 +7,78 @@ Creative Commons CC-BY-NC-SA | https://creativecommons.org/licenses/by-nc-sa/4.0
 This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format for **noncommercial purposes only**, and only so long as attribution is given to the creator. If you remix, adapt, or build upon the material, **you must license the modified material under identical terms**. For **commercial permissions contact:** hello@token.kitchen
 
 ----
-**Table of Contents**
+**Tabela de Conteúdos**
 
 *[[Impressão]]
 
-*[[About the Book]]
+*[[Acerca da Autora]]
 
-*[[How to Read This Book]]
+*[[Sobre os Tradutores]]
+
+*[[Acerca do Livro]]
+
+*[[Nota de Tradução para Português (Europeu)]]
+
+*[[Como ler este livro]]
 
 *[[Aknowledgements]]
 
-*[[Tables & Figures]]
+*[[Tabelas e Figuras]]
 
-*[[Introduction]]
+*[[Introdução]]
 
-**[[Web3 Basics]]**
+**[[Parte 1: Fundamentos Básicos da Web3]]**
 
-*[[Tokenized Networks: Web3, the Stateful Web]]
+*[[Redes Tokenizadas: Web3, a Web de Estado]]
 
-*[[Keeping Track of the Tokens: Bitcoin, Blockchain, & Other Distributed Ledgers]]
+*[[Mantendo o registo dos Tokens: Bitcoin, Blockchain e outras ledgers distribuídas]]
 
-*[[Token Security: Cryptography]]
+*[[Segurança dos Tokens: Criptografia]]
 
-*[[Who Controls The Tokens? User-Centric Identities]]
+*[[Quem Controla  os Tokens? Sistemas de Identidade Centradas no Utilizador]]
 
-**[[Web3 Applications]]
+**[[Parte 2: Aplicações Web3]]
 
-*[[Smart Contracts]]**
+*[[Contractos Inteligentes]]**
 
-*[[Institutional Economics of Web3 Networks & other DAOs]]
+*[[Economia Institucional de Redes Web3 e Outras DAOs]]
 
-*[[ Governance of Web3 Networks & Other DAOs]]
+*[[Governança de Redes Web3 e Outras DAOs]]
 
-*[[ Tokens]]
+*[[Tokens]]
 
-**[[ Token Economics & Decentralized Finance]]**
+**[[Parte 3: Token Economia & Finanças Descentralizadas]]**
 
-*[[ The Future of Money & Decentralized Finance (DeFi)]]
+*[[O Futuro do Dinheiro & Finanças Descentralizadas (DeFi)]]
 
-*[[ Stable Tokens]]
+*[[Tokens Estáveis]]
 
-*[[ Privacy Tokens]]
+*[[Tokens de Privacidade]]
 
-*[[ Trading Tokens, Atomic Swaps & DEX]]
+*[[Comércio de Tokens, Swaps Atómicos & DEX]]
 
-*[[ Lending Tokens - Decentralized Credit Systems]]
+*[[Tokens de Financiamento - Sistemas de Crédito Descentralizados]]
 
-*[[ Token Sales:ICOs, ITOs, IEOs, STOs]]
+*[[Vendas de Tokens: ICOs, ITOs, IEOs, STOs]]
 
-**[[ Token Use Cases]]**
+**[[Parte 4: Casos de Uso de Token]]**
 
-*[[ Asset Tokens & Fractional Ownership]]
+*[[Activos Tokenizados & Propriedade Fraccionária]]
 
-*[[ Purpose-Driven Tokens]]
+*[[Tokens Orientados a um Propósito]]
 
-*[[ Steemit, Hive & Reddit: Tokenized Social Networks]]
+*[[Steemit, Hive & Reddit: Redes Sociais Tokenizadas]]
 
-*[[ Basic Attention Token: Advertising Reinvented]]
+*[[Basic Attention Token: Publicidade Reinventada]]
 
-*[[ Token Curated Registries - The New Search?]]
+*[[Token Curated Registries - A Nova Busca?]]
 
-*[[ How to Design a Token System]]
+*[[Como Desenhar um Sistema Token]]
 
-**[[Annex]]**
+**[[Anexo]]**
 
-*[[ Origins of Bitcoin & the Web3]]
+*[[Origens da Bitcoin & da Web3]]
 
-*[[ Blockchain Scalability Solutions]]
+*[[Soluções de Escalabilidade]]
 
-*[[ Libra & Celo]]
-
-----
-English: https://github.com/sherminvo/TokenEconomyBook/wiki.<br>
-Print book (paperback & hardcopy) and eBook editions are also available on Amazon (https://amzn.to/2W7lQ8h) & other online bookstores.
-
-Polish: https://github.com/Token-Economy-Book/PolishTranslation/wiki (work in progress)
-Coordinate with Elwira Stadnik elwirastadnik@me.com
-
-German Version: https://github.com/Token-Economy-Book/GermanTranslation/wiki (work in progress)
-Print book (paperback & hardcopy) and eBook editions are also available on Amazon (https://amzn.to/2W7lQ8h) & other online bookstores.
-
-French: https://github.com/Token-Economy-Book/FrenchTranslation/wiki (work in progress)
-Coordinate with Philippe Honigman philh@erisma.com
-
-Japanese: is currently being translated by a team in Japan and published in a separate Github Repository: https://github.com/Naokiakazawa/TokenEconomyBook_JP/wiki (work in progress)
-If you want to contribute to the collective translation please contact the repository owner Naoki Akazawa on Github or by email: naoki@fracton.ventures. He is coordinating the translation with a local community
-
-Portugese: https://github.com/Token-Economy-Book/PortugeseTranslation/wiki (work in progress)
-If you want to contribute to the collective translation please contact: jsousa@borsini.com, courtnay@uol.com.br, anthagas@hotmail.com
-
-Chinese: https://github.com/Token-Economy-Book/ChineseTranslation/wiki (work in progress)
-currently being coordinated and translated by Joanne Long.
-If you want to contribute to the collective translation please contact: xueting.long20@imperial.ac.uk
-
-Farsi: is currently being translated by in a telegram channel by Malihe Mahdavisefat. Due to the sanctions against Iran, Github limits Iranians from contributing, which is why Malieh started the translation in her Telegram channel: t.me/rayablockchain. Contact her directly for collaboration.
-
-Catalan: https://github.com/Token-Economy-Book/CatalanTranslation/wiki (work in progress)
-Coordinate with Marc Rocas marc@blockchaincatalunya.org
-
-Spanish: https://github.com/Token-Economy-Book/SpanishTranslation/wiki (work in progress)
-Coordinate with martin.bertoni@ucc.edu.ar and Sebastián Heredia Querro herediaquerro.mde@ucc.edu.ar
+*[[Libra & Celo]]
