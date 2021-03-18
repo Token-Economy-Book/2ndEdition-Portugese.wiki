@@ -1,6 +1,0 @@
-Gostaria de expressar a minha gratidão a algumas pessoas que me têm inspirado ou que me apoiaram desde o início da jornada de criptografia, ou que tenham contribuído com informações e opiniões para este livro: Pedro Kaas, Valentin Kalinov, Alfred Taudes, Michael Zargham, Justyna Zubrycka, Caroline Helbing, Jakob Hackel, Kris Paruch, Susanne Guth, Guido Schäfer, Sofie Schock, Tom Fürstner, Robert Krimmer, Markus Sabadello e todos os assessores e colaboradores da BlockchainHub, incluindo meus queridos amigos de Lunar Ventures em Berlim. Estou também grata por todas as pessoas que apoiaram a criação do Laboratório de pesquisa Criptoeconómica da Universidade de Economia de Viena e que acreditavam na necessidade de pesquisa interdisciplinar dedicada a este tema.
-
-Sou especialmente grata pela hospitalidade e ambiente inclusivo do Ethereum Office em Berlim, que nos ofereceu abrigo no seu espaço de trabalho ao montar o BlockchainHu, e pela mente aberta de todas as pessoas envolvidas nas actividades pós-“ TheDAO hack” , trabalhando 24 horas por dia, 7 dias por semana, para encontrar uma solução para recuperar fundos esgotados, o que me ensinou muito sobre desenvolvimento de software de código aberto e correção de bugs em redes descentralizadas.
-
-~
-Shermin Voshmgir, Junho  2020 
