@@ -82,7 +82,7 @@ Soluções de tokens estáveis bem sucedidas poderiam resolver o entrave do uso 
 
 ### Resumo do capítulo
 
-# A estabilidade de valor é uma das funções mais importantes do dinheiro para que possa servir como unidade de conta. O objectivo dos tokens estáveis é fornecer um valor estável em relação ao preço de outro activo. \
+A estabilidade de valor é uma das funções mais importantes do dinheiro para que possa servir como unidade de conta. O objectivo dos tokens estáveis é fornecer um valor estável em relação ao preço de outro activo. \
 ~  \
 O protocolo Bitcoin introduziu um algoritmo de consenso inovador, mas o protocolo define apenas uma política monetária rudimentar que simplesmente regula e limita a quantidade de tokens cunhados ao longo do tempo. O protocolo não proporciona estabilidade dos preços. \
 ~  \
