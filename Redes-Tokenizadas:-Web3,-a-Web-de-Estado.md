@@ -79,7 +79,6 @@ Aplicações descentralizadas não se aparentam diferentes dos sites actuais ou 
 Para o utilizador comum, as aplicações descentralizadas precisam ser vistas e sentidas da mesma forma que as aplicações existentes, o que significa que elas precisam ser tão fáceis e intuitivas de usar para serem adoptadas em maior escala. Actualmente, software de carteiras e gestão de chaves ainda são difíceis de serem usadas e percebidas por parte do utilizador comum, o que pode ser um factor de estrangulamento para a adopção em massa de aplicações Web3. Além disso, a adopção em larga escala só pode acontecer se a desconfiança em relação às soluções centralizadas for suficientemente elevada para justificar os “_trade-off_” de usabilidade.
 
 
-
 ### Resumo do Capítulo
 
 A Internet que temos hoje está avariada. Não controlamos os nossos dados, nem temos uma camada nativa de compensação de valores. Cada vez que interagimos através da Internet, cópias dos nossos dados são enviados para o servidor de um fornecedor de serviços, e cada vez que isso acontece, perdemos o controlo sobre os nossos dados. Isto levanta, obviamente, questões de confiança. \
