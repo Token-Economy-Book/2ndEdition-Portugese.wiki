@@ -13,27 +13,14 @@ Neste contexto, as redes blockchain parecem ser uma força motriz da próxima ge
 Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de back-end. A Web3 reinventa como a Internet é conectada na infraestrutura, combinando as funções de sistema da Internet com as funções de sistema dos computadores. No entanto, nada vai mudar no front-end da Internet para o utilizador comum. A Web3 representa um conjunto de protocolos, com os livros-razão distribuídos como sua espinha dorsal. A informação é gerida de forma colaborativa por uma rede P2P de computadores. As regras de gestão são formalizadas no protocolo e garantidas por maioria de consenso de todos os participantes da rede, que são incentivados com um token de rede em prol de suas actividades. O protocolo formaliza as regras de governança da rede e garante que as pessoas que não se conhecem ou confiam umas nas outras alcancem e estabeleçam acordos através da Web. O tentar manipular dados num servidor centralizado assemelha-se a invadir uma casa, onde a segurança é fornecida por uma vedação e um sistema de alarme, tarefa que mais fácil do que dificilmente pode ser alcançada; a Web3 é projectada de tal maneira que seria necessário invadir várias casas ao redor do planeta simultaneamente, cada uma com sua própria vedação e sistema de alarme. Isto pode ser possível – pelo menos em teoria -, mas proibitivamente caro.
 
  
+***
+![History of the Web](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/13_HistroyOfWeb%20(PT).png) 
+***
+![Centralized vs. Distributed](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/10_ClientServer_DataMon_DataDemocracy_CentralizedvsDistributed%20(PT).png)
+***
 
 
-
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
-
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
-
-
-### Blockchain: Um Protocolo de Estado {#blockchain-um-protocolo-de-estado}
+### Blockchain: Um Protocolo de Estado
 
 A Internet que usamos está sem Estado. Não tem um mecanismo nativo para transferir o que a ciência da computação se refere como "Estado". Estado refere-se a informação, ou o status de "quem é quem?"; "Quem detém o quê?" e "quem tem o direito de fazer o quê?" numa rede. A capacidade de transferir valor facilmente e P2P é essencial para mercados eficientes, e "estado" é uma propriedade chave para gerir e transferir valores. Na Web3, os valores são representados por símbolos criptograficamente seguros.
 
@@ -58,14 +45,11 @@ Uma das questões de pesquisa aplicada mais prementes ao desenvolver tecnologias
 
 Pese embora as arquiteturas descentralizadas serem mais resistentes do que seus antecessores centralizados (Web2), elas também são mais lentas. Velocidade, desempenho e usabilidade são pontos de estrangulamento na Web3 que muito provavelmente serão resolvidos ao longo do tempo, logo que os componentes principais da Web3 estejam em pleno funcionamento (leia mais: anexo - escalabilidade). É provável que o futuro da Internet seja mais descentralizado, mas isso não significa que nos vamos livrar completamente dos sistemas centralizados. Os sistemas centralizados têm vantagens e provavelmente prevalecerão, pelo menos para casos de uso específicos.
 
+***
 
-    
+![Web2 vs Web3](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/15_Web2vsWeb3%20(PT)-.png)
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
+***
 
 
 ### Aplicações Descentralizadas na Web3
