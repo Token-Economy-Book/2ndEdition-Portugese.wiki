@@ -156,11 +156,15 @@ Ter advogados, economistas e cientistas sociais como parte da equipa, para além
 
 ### Resumo do Capítulo
 
-[^1]: [http://tokenengineering.wikidot.com/](http://tokenengineering.wikidot.com/)
+[^1]:
+    _ [http://tokenengineering.wikidot.com/](http://tokenengineering.wikidot.com/)_
 
-[^2]: [https://en.wikipedia.org/w/index.php?title=Design&oldid=943088539](https://en.wikipedia.org/w/index.php?title=Design&oldid=943088539)
+[^2]:
+    _ [https://en.wikipedia.org/w/index.php?title=Design&oldid=943088539](https://en.wikipedia.org/w/index.php?title=Design&oldid=943088539)_
 
-[^3]: [https://en.wikipedia.org/w/index.php?title=Engineering&oldid=943637749 ](https://en.wikipedia.org/w/index.php?title=Engineering&oldid=943637749)
+[^3]:
+    _ [https://en.wikipedia.org/w/index.php?title=Engineering&oldid=943637749 ](https://en.wikipedia.org/w/index.php?title=Engineering&oldid=943637749)_
+
 
 [^4]: "A teoria dos sistemas complexos investiga as relações entre as partes do sistema com os comportamentos coletivos do sistema e o ambiente do sistema". Os sistemas complexos diferem dos outros sistemas, na medida em que o comportamento do sistema não pode ser facilmente inferido a partir das mudanças de estado induzidas pelos actores da rede. Propriedades como a emergência, não-linearidade, adaptação, ordem espontânea e loops de feedback são típicas de sistemas complexos. Abordagens de modelagem que ignoram tais dificuldades produzirão modelos que não são úteis para a modelagem e direção desses sistemas". Voshmgir, S.; Zargham, M.: "Foundations of Cryptoeconomic Systems" (ver referências)
 
