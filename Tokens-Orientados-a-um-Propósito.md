@@ -107,12 +107,10 @@ Se os bens públicos ficarem sujeitos a restrições, tornam-se bens escassos ou
 ~  \
 A criação de bens privados conduz frequentemente a "externalidades negativas" para bens comuns, como o ambiente. As externalidades em economia referem-se aos custos ou benefícios que afectam uma pessoa ou comunidade, que não optou por incorrer nesse custo ou benefício. As "externalidades negativas" são o resultado de actividades de pessoas e instituições que causam um custo indirecto (efeito negativo) noutras pessoas ou instituições. As "externalidades positivas" podem surgir se, por exemplo, dois agricultores vizinhos tiverem efeitos ecológicos positivos um sobre o outro. \
 ~  \
-
 Incentivar a redução das emissões de CO2 com um token é um exemplo de uma externalidade positiva que poderia contribuir para o bem-estar de um bem comum, como a qualidade do ar de uma cidade. \
 ~  \
 Ainda que a produção colectiva de bens públicos possa resultar em externalidades positivas, não exclui necessariamente outras externalidades negativas. Se não forem bem concebidas,os tokens orientados para um propósito podem ter externalidades positivas e negativas: enquanto que a '’Proof of Work" é um mecanismo essencial para a manutenção de um bem público, o acto de mineração  de Bitcoin consome grande quantidade de energia, produzindo externalidades negativas para a sociedade. \
 ~  \
-
 O design actual das redes tokenizadas é confrontado com muitos problemas de "free-rider" e com a "tragédia dos comuns" que precisam de ser antecipados no design dos mecanismos de governança dos tokens de tais redes tokenizadas. \
 ~  \
 Os actuais mecanismos de consenso baseiam-se na ideia de uma teoria económica neoclássica e no conceito de um actor económico racional - "homo economicus" - que reduz a tomada de decisões económicas à simples maximização do lucro com base numa maximização do lucro individual e na ideia de "egoísmo perfeito". Embora a ideia de "egoísmo perfeito" e os pressupostos de racionalidade possam fazer sentido no contexto de protocolos de blockchain, uma vez que o "consenso" não é na realidade gerido directamente pelos humanos e quase exclusivamente pela actividade bot, tais pressupostos de racionalidade podem não fazer sentido para a concepção do mecanismo do comportamento humano para a redução das emissões de CO2, contribuições para uma rede social, ou contribuições para uma lista de curadoria tokenizada. \
