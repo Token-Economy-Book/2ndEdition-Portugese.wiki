@@ -21,7 +21,7 @@ A "política monetária" dos tokens orientados para um propósito pode ser regul
 O estudo da economia, teoria da escolha pública, teoria dos bens públicos, e ciências comportamentais serão essenciais para uma melhor compreensão, e como resultado, também um melhor processo de design e engenharia dos tokens orientados para um propósito (ler mais: Parte 4 - Como Conceber um Sistema Token).
 
 
-### Bens Públicos e a Tragédia dos Comuns {#bens-públicos-e-a-tragédia-dos-comuns}
+### Bens Públicos e a Tragédia dos Comuns
 
 Em economia, o termo "bens públicos" refere-se a bens que qualquer indivíduo pode utilizar sem pagar por eles (não-excludente ou sem permissão), e onde a utilização por um indivíduo não reduz a disponibilidade para outros (não rivais, ou ilimitados). Os bens públicos que satisfazem ambas as condições apenas em certa medida são referidos como bens públicos impuros. Os bens públicos podem ser fornecidos por um governo, ou estar disponíveis na sua natureza. Os bens públicos globais não têm restrições geográficas, e estão disponíveis a nível mundial. Exemplos disso são: o conhecimento, a Internet, e certos recursos naturais. A rede de pagamento Bitcoin poderia ser vista como uma nova forma de bem público orientado para a tecnologia, embora impura. A conservação e a manutenção da rede são colectivas e não-permissionadas. A utilização da rede é  não-permissionadas e não rivalizada, mas apenas enquanto não forem atingidos os limites de capacidade. Na sua forma actual, as redes públicas em blockchain não têm uma boa escala e podem ser consideradas como rivais quando a rede fica congestionada. As redes sociais P2P e os Token de Curadoria de registos são também bens públicos orientados para a tecnologia.
 
@@ -34,7 +34,7 @@ Os bens comuns são semelhantes aos bens públicos, uma vez que não podem ser e
 Embora os recursos haliêuticos mundiais possam ser vistos como um recurso não excludente, são finitos e estão a diminuir devido à contínua pesca em alto mar por diferentes actores privados em todo o mundo. Livros-razão públicos de última geração são sempre, em algum nível, rivais, mas têm mais carácter de bem público, pelo menos actualmente. Isto pode mudar à medida que a tecnologia evoluir. Os tokens orientados para um propósito podem ser programados para manter ou restaurar um bem comum, e podem possivelmente resolver muitos problemas da tragédia dos comuns que a sociedade enfrenta actualmente. Os tokens de CO2, como descrito anteriormente, poderiam fornecer um mecanismo para "direcionar" os indivíduos para contribuírem colectivamente para a redução de externalidades negativas de um bem comum. 
 
 
-### Externalidades Positivas & Negativas {#externalidades-positivas-&-negativas}
+### Externalidades Positivas & Negativas
 
 O nosso sistema económico actual incentiva predominantemente a criação de valor individual sob a forma de bens privados. Os bens privados vêm acompanhados de direitos de propriedade privada que impedem outros de utilizar o bem ou consumir os seus benefícios, a menos que paguem por ele (excludentes). Com os bens físicos, o consumo por uma pessoa impede o consumo de outra (rival). Para os bens digitais é diferente, mas a escassez artificial pode ser criada com instrumentos de gestão de direitos digitais (protecção dos direitos autorais). Um bem privado pode ser alugado a outra pessoa, concedendo direitos de acesso temporários. As patentes também criam escassez artificial ao proporcionar monopólios temporários. Estes são mecanismos legais para impor a possibilidade de exclusão de qualquer outra pessoa que procure utilizar a tecnologia patenteada.
 
@@ -59,7 +59,7 @@ No design do mecanismo de tokens orientados para um propósito, tais consideraç
 Nos últimos anos, a ciência dos dados e as comunidades de I.A. - Inteligência Artificial - têm, na sua maioria, desconsiderado estes princípios, provavelmente como resultado da maximização do lucro sobre a ética. O discurso ético no contexto empresarial foi muitas vezes sacrificado em detrimento do pensamento de eficiência a curto prazo. Este foi um problema sistemático que começou com as universidades, como a minha própria alma mater, erradicando a ética empresarial do currículo geral de estudos nos anos 90. Integrar os princípios éticos da engenharia, cibernética e economia com os  modernos conhecimentos em I.A. é o que há de mais próximo de um caso de referência para o design criptoeconómico de tokens orientados para um propósito.
 
 
-### Finanças Comportamentais & Teoria dos Jogos Comportamental  {#finanças-comportamentais-&-teoria-dos-jogos-comportamental}
+### Finanças Comportamentais & Teoria dos Jogos Comportamental
 
 Estudos de finanças comportamentais explicam porque é que os actores do mercado são economicamente "irracionais" e as consequentes ineficiências de tal comportamento irracional, bem como a forma como outros podem lucrar com tal (previsível) irracionalidade. Entre outros, as finanças comportamentais explicam como as reacções a novas informações afectam os movimentos do mercado, tais como bolhas e crashes. Os resultados das finanças comportamentais são aspectos importantes a considerar quando se modelam tokens orientados para um propósito definido e mecanismos de mercado DeFi, alguns dos quais são discutidos na Parte 4 - Token de Curadoria de Registos.
 
@@ -84,8 +84,6 @@ A economia e a matemática, e mesmo as disciplinas de engenharia, já desenvolve
 
 A criação de um mecanismo é um problema de optimização que visa maximizar uma função objectiva para actores individuais (tais como os seus rendimentos ou reputação), sob um conjunto de restrições. Embora a Ethereum e protocolos similares tenham tornado possível criar qualquer tipo de token com algumas linhas de código, utilizando um simples contracto inteligente que funciona numa infraestrutura pública, ainda (i) nos faltam blocos e padrões arquetípicos de construção, também referidos como "primitivas criptoeconómicas"[^1]; (ii) Também nos faltam as ferramentas de modelação e previsão necessárias para o design das funcionalidades de governança desses tokens, especialmente para tipos mais complexos de tokens orientados para um propósito específico que pretendem auto-incentivar algum tipo de comportamento numa rede de agentes autónomos; (iii) Além disso, existem poucas melhores práticas para o design de tokens. Embora muitos tokens tenham sido emitidos através da venda de tokens nos últimos anos - sobretudo para fins de angariação de fundos - a maioria destes tokens emitidos carece de funcionalidade e design de mecanismos adequados. Até agora, tem havido pouca sobreposição com a comunidade académica que estuda este campo e com os criadores de muitos "tokens orientados para um propósito específicos". A comunidade de emissores de tokens será aconselhada a utilizar métodos e resultados do design de mecanismos no próprio protocolo de tokens com propósito específico.
 
-
-### 
 
 
 ### Resumo do Capítulo  
