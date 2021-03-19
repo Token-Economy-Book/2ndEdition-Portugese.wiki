@@ -254,30 +254,23 @@ Ledgers distribuídas permitem que um grupo díspar de actores da rede ao longo 
 
 ### Resumo do Capítulo
 
-As Blockchain são infraestruturas públicas que mantêm colectivamente uma ledger partilhada e distribuída, onde são armazenadas cópias imutáveis e encriptadas da informação em todos os computadores da rede.
-\ 
+As Blockchain são infraestruturas públicas que mantêm colectivamente uma ledger partilhada e distribuída, onde são armazenadas cópias imutáveis e encriptadas da informação em todos os computadores da rede.\ 
 ~ \ 
-A ledger contém todas as transacções já realizadas. As transacções são armazenadas de forma inviolável: uma alteração num bloco irá alterar todos os blocos subsequentes, tornando-os inválidos. A ledger, armazenada em todos os computadores da rede, garante que cada token é transferido apenas uma só vez, não podendo ser duplicado digitalmente. Ele age como um notário digital, e um carimbo de data/hora verificável publicamente.
-\ 
+A ledger contém todas as transacções já realizadas. As transacções são armazenadas de forma inviolável: uma alteração num bloco irá alterar todos os blocos subsequentes, tornando-os inválidos. A ledger, armazenada em todos os computadores da rede, garante que cada token é transferido apenas uma só vez, não podendo ser duplicado digitalmente. Ele age como um notário digital, e um carimbo de data/hora verificável publicamente.\ 
 ~ \ 
-Todos os participantes da rede têm igual acesso aos mesmos dados em tempo real. As transacções processadas pela rede são transparentes para todos os actores e podem ser rastreadas até à sua origem. 
-\ 
+Todos os participantes da rede têm igual acesso aos mesmos dados em tempo real. As transacções processadas pela rede são transparentes para todos os actores e podem ser rastreadas até à sua origem. \ 
 ~ \ 
-Ao contrário das bases de dados distribuídas, as Blockchains permitem o controlo distribuído, onde diferentes partes que não confiam umas nas outras podem compartilhar informações sem a necessidade de um administrador central. A administração algorítmica da lógica de negócio e das regras de governança, com protocolos de consenso e contractos inteligentes, permite o próximo nível de automação das nossas actividades socioeconómicas.
-\ 
+Ao contrário das bases de dados distribuídas, as Blockchains permitem o controlo distribuído, onde diferentes partes que não confiam umas nas outras podem compartilhar informações sem a necessidade de um administrador central. A administração algorítmica da lógica de negócio e das regras de governança, com protocolos de consenso e contractos inteligentes, permite o próximo nível de automação das nossas actividades socioeconómicas.\ 
 ~ \ 
-O conceito de Blockchain baseia-se na ideia de redes P2P e fornece um conjunto universal de dados em que todos os actores podem confiar, mesmo que não se conheçam ou não confiem uns nos outros. Pessoas e instituições que não se conhecem ou confiam umas nas outras e residem em países diferentes, estando sujeitas a jurisdições diferentes, e que não têm acordos legalmente vinculativos uns com os outros podem agora interagir através da Internet sem a necessidade de terceiros de confiança como bancos, plataformas de Internet, ou outros tipos de instituições de compensação.
-\ ~ \ 
-Os problemas em torno das redes P2P criptografadas têm sido discutidos no ambiente académico em diferentes estágios evolutivos desde os anos 80. No entanto, antes do surgimento do Bitcoin, nunca tinha havido uma implementação prática de uma rede P2P que conseguisse evitar o problema do gasto duplo, sem a necessidade de intermediários confiáveis que garantissem a troca de valores.
- \
-~  \
-O "problema do gasto duplo" refere-se ao facto de que na Internet actual, o dinheiro digital, na forma de arquivo, pode ser copiado, e cópias desse mesmo arquivo digital podem ser enviadas de um computador para vários outros computadores ao mesmo tempo.
-\ ~ \ 
-Os mecanismos de consenso, como o Proof-of-Work, permitem o controlo distribuído. Têm na sua génese a combinação de incentivos económicos e a criptografia. A teoria dos jogos é usada para recompensar os actores da rede com um token de rede nativa. Este mecanismo de recompensa é concebido de tal forma que se torna economicamente inviável enganar a rede. O mecanismo de consenso torna extremamente difícil falsificar a cadeia de blocos, devido à imensa quantidade de poder computacional que seria necessário para o fazer.
-\ 
+O conceito de Blockchain baseia-se na ideia de redes P2P e fornece um conjunto universal de dados em que todos os actores podem confiar, mesmo que não se conheçam ou não confiem uns nos outros. Pessoas e instituições que não se conhecem ou confiam umas nas outras e residem em países diferentes, estando sujeitas a jurisdições diferentes, e que não têm acordos legalmente vinculativos uns com os outros podem agora interagir através da Internet sem a necessidade de terceiros de confiança como bancos, plataformas de Internet, ou outros tipos de instituições de compensação.\ 
 ~ \ 
-Ao contrário das redes públicas e não-permissionadas, nas redes privadas e permissionadas os intervenientes da rede são-no apenas por convite, o que significa que todos os validadores são membros de um consórcio. 
-\ 
+Os problemas em torno das redes P2P criptografadas têm sido discutidos no ambiente académico em diferentes estágios evolutivos desde os anos 80. No entanto, antes do surgimento do Bitcoin, nunca tinha havido uma implementação prática de uma rede P2P que conseguisse evitar o problema do gasto duplo, sem a necessidade de intermediários confiáveis que garantissem a troca de valores.\ 
+~ \ 
+O "problema do gasto duplo" refere-se ao facto de que na Internet actual, o dinheiro digital, na forma de arquivo, pode ser copiado, e cópias desse mesmo arquivo digital podem ser enviadas de um computador para vários outros computadores ao mesmo tempo.\ 
+~ \ 
+Os mecanismos de consenso, como o Proof-of-Work, permitem o controlo distribuído. Têm na sua génese a combinação de incentivos económicos e a criptografia. A teoria dos jogos é usada para recompensar os actores da rede com um token de rede nativa. Este mecanismo de recompensa é concebido de tal forma que se torna economicamente inviável enganar a rede. O mecanismo de consenso torna extremamente difícil falsificar a cadeia de blocos, devido à imensa quantidade de poder computacional que seria necessário para o fazer.\ 
+~ \ 
+Ao contrário das redes públicas e não-permissionadas, nas redes privadas e permissionadas os intervenientes da rede são-no apenas por convite, o que significa que todos os validadores são membros de um consórcio. \ 
 ~ \ 
 "Ledger distribuída" surgiu como um termo abrangente utilizado para descrever tecnologias que distribuem registos ou informações entre todos os que a utilizam, sejam elas permissionadas ou não, e independentemente dos seus mecanismos de consenso ou estruturas de dados.
 \ 
