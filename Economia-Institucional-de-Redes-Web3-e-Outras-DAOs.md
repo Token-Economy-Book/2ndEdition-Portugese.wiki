@@ -63,10 +63,9 @@ Os Estados-Nação são comparáveis a redes permissionadas, em vez de redes nã
 ***
 ![Institutional Economics of DAOs 1](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/26a_InstitutionalEconomicsDAOs%20(PT).png) 
 ***
-![Institutional Economics of DAOs 2](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/26b_InstitutionalEconomicsDAOs%20(PT).png) 
+![Institutional Economics of DAOs 2](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/26b_InstitutionalEconomicsDAOs%20(PT).jpg) 
 ***
-![Institutional Economics of DAOs 1](https://github.com/sherminvo/TokenEconomyBook/blob/main/imgs/26b_InstitutionalEconomicsOFDAOS.png) 
-***
+
 
 
 ### Política Monetária e Fiscal dos DAO
