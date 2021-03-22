@@ -21,9 +21,9 @@ Estamos a ver muitos mais DAOs, com uma vasta gama de objectivos, a emergir no t
 
 <p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-
-![alt_text](images/image1.png "image_tooltip")
-
+***
+![Blockchain Networks are Complex Socioeconomic Systems](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/32_CompleySystems%20(PT).png) 
+***
 
 
 ### DAOs vs. Organizações Tradicionais {#daos-vs-organizações-tradicionais}
@@ -38,13 +38,9 @@ As <span style="text-decoration:underline;">Organizações Autónomas Descentral
 
 As DAO são de código aberto, portanto transparentes, e se bem concebidas, incorruptíveis. Todas as transacções da organização são registadas e mantidas por uma rede em blockchain. As propostas de actualização do código podem ser feitas por qualquer pessoa da rede, e são votadas por consenso maioritário dos actores envolvidos na rede. Como tal, as DAO podem ser vistos como organismos distribuídos, ou tribos distribuídas na Internet, que vivem na Internet e existem autonomamente, mas também dependem fortemente de indivíduos especializados ou organizações mais pequenas para executar certas tarefas que não podem ser substituídas pela automatização. No entanto, gostaria de argumentar que não existe uma organização totalmente descentralizada e autónoma. Dependendo das regras de governança, existem diferentes níveis de descentralização. Além disso, embora a rede possa ser geograficamente descentralizada, com muitos actores de rede independentes mas iguais, as regras de governação escritas no contracto inteligente ou protocolo de blockchain serão sempre um ponto de centralização e de perda de autonomia directa. Os DAOs podem ser arquitetonicamente descentralizados (os actores independentes gerem nós diferentes) e são geograficamente descentralizados (sujeitos a jurisdições diferentes), mas são logicamente centralizados em torno do protocolo. A questão de como actualizar o protocolo, quando e se necessário, é muitas vezes delegada a um conjunto de peritos que compreendem os meandros técnico-jurídicos do código, e portanto representam um ponto de centralização (ler mais: Parte 2 - Governança On-Chain vs. Governança Off-Chain).
 
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
+***
+![Top Down Organizations vs Decentralized Autonomous Organizations](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/09_TopDownOrgas_DAOs%20(PT).png) 
+***
 
 As redes Web3 e os contractos inteligentes baseados em DAO são sistemas complexos que são compostos por três redes interdependentes: (i) uma rede de computadores, (ii) uma rede de pessoas, (iii) uma rede de fluxo de tokens. São redes socioeconómicas adaptativas que são dinâmicas no tempo e no espaço. Dinâmica refere-se às contínuas mudanças de estado da rede como resultado das ações estabelecidas pelos seus agentes humanos (envio de tokens ou consumo de outros serviços de rede, contribuição com código, ou bifurcação noutra rede). Adaptativo significa que os participantes do DAO se adaptam constantemente à rede da qual fazem parte devido aos feedback-loops entre os actores individuais e toda a rede. As ações individuais afetam o sistema e como resultado, o sistema como um todo evolui ao longo do tempo. Os sistemas complexos diferem de outros sistemas (menos complexos), na medida em que o comportamento ao nível do sistema não pode ser facilmente concluído ou previsto a partir das mudanças de estado locais induzidas pelos actores individuais da rede. 
 
@@ -64,21 +60,11 @@ Na sua estrutura institucional, as redes Web3 assemelham-se muito mais a Estados
 Os Estados-Nação são comparáveis a redes permissionadas, em vez de redes não-permissionadas. Na maioria dos países, apenas os cidadãos dos referidos Estados-Nação têm o privilégio de fazer parte da rede, ou por outras palavras, de viver e trabalhar nesse país. Os não cidadãos podem receber permissão temporária para entrar no país ou trabalhar no mesmo. Embora se possa optar por entrar e sair, por via de imigração ou emigração, esta opção tem geralmente um elevado custo pessoal e económico, e leva tempo. Os Estados-Nação dirigem as ações dos seus cidadãos principalmente por desincentivo: quando infringe a lei, tem de pagar uma multa ou ir para a prisão. Os impostos podem ser considerados como custos de transacção de rede que os cidadãos pagam para receber serviços governamentais. Em alguns casos, os governos nacionais instituem benefícios fiscais e subsídios que funcionam como incentivos positivos para "empurrar" os seus cidadãos para um comportamento específico. A política tributária faz parte da política fiscal de um país que, juntamente com as políticas do banco central, decide sobre as políticas monetárias, com o objetivo de conduzir os actores da rede a um determinado comportamento económico.
 
 
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
-
-
-### 
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.png "image_tooltip")
-
+***
+![Institutional Economics of DAOs 1](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/26a_InstitutionalEconomicsDAOs%20(PT).png) 
+***
+![https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/26b_InstitutionalEconomicsDAOs%20(PT).png) 
+***
 
 
 ### Política Monetária e Fiscal dos DAO
