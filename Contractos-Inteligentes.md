@@ -10,13 +10,9 @@ Embora o conceito de contractos inteligentes não seja novo, as redes blockchain
 
 Um contracto inteligente é um acordo de auto-execução, materializado na forma de um software. O código contém um conjunto de regras segundo as quais as partes desse contracto inteligente concordam em interagir umas com as outras. Em qualquer altura, no momento em que as regras predefinidas forem cumpridas, o acordo é automaticamente executado por consenso maioritário da rede de blockchain. Os contractos inteligentes fornecem mecanismos para a gestão eficiente de activos tokenizados e direitos de acesso entre duas ou mais partes. Pode-se pensar nisto como uma caixa criptográfica que desbloqueia valor ou acesso, se e quando condições específicas pré-definidas forem cumpridas. Os contractos inteligentes fornecem, portanto, uma forma pública e verificável de incorporar regras de governança e lógica de negócio em algumas linhas de código, que podem ser auditadas e aplicadas pelo consenso maioritário de uma rede P2P.
 
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
+***
+![Smart Contracts](https://github.com/sherminvo/TokenEconomyBook/blob/main/imgs/05_SmartContracts.png) 
+***
 
 Um contracto inteligente pode ser invocado de entidades dentro (de outros contractos inteligentes) e fora (fontes de dados externas) de uma rede de blockchain. Alimentadores de dados externos, os chamados "oráculos", inserem dados que são relevantes para o contracto inteligente do mundo fora da cadeia no contracto inteligente. Podem acompanhar o desempenho do contracto em tempo real e podem, portanto, poupar custos, uma vez que o cumprimento e o controlo ocorrem em tempo real. Os contractos inteligentes reduzem os custos de transacção dos acordos. Especificamente, reduzem os custos de (i) chegar a um acordo, (ii) formalização, e (iii) execução. Se implementados correctamente, os contractos inteligentes podem proporcionar uma segurança de transacção superior à lei contratual tradicional, reduzindo assim os custos de coordenação da auditoria e aplicação de tais acordos. Os contractos inteligentes também contornam o dilema do “principal-agente” das organizações, proporcionando mais transparência e responsabilidade, e reduzindo a burocracia (ler mais: Parte 2 - Economia Institucional dos DAO).
 
@@ -68,9 +64,6 @@ O principal desafio em relação aos oráculos é que as pessoas precisam de con
 É importante notar que um contracto inteligente não espera que os dados de uma fonte externa fluam para o sistema. O contracto tem de ser invocado, o que significa que se tem de gastar recursos da rede para chamar dados do mundo exterior. Isto induz os custos de transacção da rede. No caso do Ethereum, este seria o custo do "Gás".
 
 
-     
-
-
 ### O caso prático da compra de um carro em segunda mão
 
 Se duas pessoas, digamos Alice e Bob, não se conhecem e não se confiam entre si, normalmente precisariam de um terceiro de confiança que servisse de intermediário para verificar as transacções e fazê-las cumprir. Com contractos inteligentes e redes de blockchain, já não precisam desses intermediários de confiança para a compensação ou liquidação das suas transacções. Tomando o exemplo da compra e venda de um carro usado: Se a Alice quer comprar hoje um carro ao Bob, é necessário que uma série de terceiros de confiança verifiquem e autentiquem o negócio. O processo difere de país para país, mas envolve sempre pelo menos um, mas normalmente mais, terceiros de confiança: autoridade de registo automóvel, em combinação com um notário e/ou companhia de seguros. Pode ser um processo complicado e moroso, incluindo as taxas daí resultantes. Se e quando todas as autoridades e empresas envolvidas utilizarem registos distribuídos, um contracto inteligente poderá ser utilizado para formalizar todas as regras de uma venda de automóvel válida, incluindo a liquidação de serviços adicionais como a compra de uma apólice de seguro automóvel. Se a Alice quisesse comprar o carro ao Bob utilizando contractos inteligentes, o processo poderia potencialmente assemelhar-se a este:
@@ -85,28 +78,13 @@ Se duas pessoas, digamos Alice e Bob, não se conhecem e não se confiam entre s
 
 * Bob pode agora estacionar o seu carro na garagem. O seu carro, que também tem uma identidade única na blockchain, será agora registado como estando estacionado na garagem e Alice receberá uma notificação sobre onde levantar o carro com o seu código de acesso.
 
-* Alice pode agora recolher o carro na garagem especificada, protegida por uma fechadura inteligente ligada à blockchain e gerida pelo contracto inteligente que tanto Bob como Alice utilizam. Ela pode abrir a garagem com a sua chave privada, que a identifica como a legítima proprietária do carro. O carro é dela, está registado em seu nome e tem seguro.
+* Alice pode agora recolher o carro na garagem especificada, protegida por uma fechadura inteligente ligada à blockchain e gerida pelo contracto inteligente que tanto Bob como Alice utilizam. Ela pode abrir a garagem com a sua chave privada, que a identifica como a legítima proprietária do carro. O carro é dela, está registado em seu nome e tem seguro.    
 
-
-    
-
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
-
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
-
-
+***
+![Buying a second hand car in the Web2](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/07_BuyingCarWeb2%20(PT).png) 
+***
+![Buying a second hand car in the Web3](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/08_BuyingCarWeb3%20(PT).png) 
+***
 
 Utilizando contractos inteligentes, podemos agora evitar a interferência manual de certas instituições como as autoridades automóveis, companhias de seguros, e em alguns países também notários, isto no dia em que os enquadramentos regulamentares o permitirem. Cada computador que execute o protocolo da blockchain será capaz de verificar se alguém é ou não o legítimo proprietário de um automóvel. Roubar carros não será tão fácil como hoje, uma vez que os carros que estejam equipados com chaves digitais utilizarão contractos inteligentes para controlo de acesso. Certos processos automatizados exigirão também a convergência de contractos inteligentes com alimentação de dados a partir de software e hardware externos, como seria o caso de fotografias tiradas na garagem para monitorizar o estado do carro. Como proprietário do carro, poderá ainda utilizar contractos inteligentes para autorizar outras pessoas a conduzir o seu carro, registando a sua identidade na blockchain juntamente com o contracto inteligente do seu carro. 
 
