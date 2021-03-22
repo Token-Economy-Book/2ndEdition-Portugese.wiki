@@ -21,13 +21,9 @@ Os tokens são temporariamente trancados como mecanismo de segurança em caso de
 
 Vamos supor que Alice tem 200 ETH e Bob tem 100 ETH. Dentro de um certo período de tempo, Alice envia dez pagamentos de 10 ETH e Bob envia a Alice dois pagamentos de 25 ETH. Se todas as transacções fossem liquidadas diretamente na rede Ethereum, doze transacções individuais seriam registradas por todos os nós da rede. Isso não só iria aumentar o número de transacções e atrasar a rede, como também seria mais caro para Alice e Bob, uma vez que cada transacção incorreria numa taxa de transacção. Usando um state channel para liquidar tais transacções bilaterais, apenas o saldo de todas as transacções precisa ser liquidado diretamente na blockchain, uma vez passado o tempo pré-definido. Isto significa que apenas duas transacções serão registradas pela rede: as transacções de abertura e encerramento do canal.
 
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
+***
+![State Channels](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/State_Channels%20(PT).png)
+***
 
 Manter as transacções fora da cadeia e exclusivamente entre ambas as partes não só é mais barato e rápido, como também preserva mais a privacidade. Tudo acontece dentro de um canal, em vez de ser transmitido publicamente por toda a rede. As únicas transacções que são registadas na cadeia e visíveis ao público são as transacções de abertura e fecho. O lado negativo deste processo: os state channels precisam da disponibilidade total de todos os participantes envolvidos. Caso contrário, se o encerramento final do canal, e portanto a submissão final do estado, fosse submetido por um mau actor, os tokens poderiam estar em risco. Para fazer face a ataques maliciosos, os tokens bloqueados podem ser retidos pelo contracto inteligente para penalizar o actor malicioso. Isto requer monitoramento e poderia ser terceirizado para prestadores de serviços, os chamados contractos de juiz, em troca de uma taxa. Os state channels, portanto, só são úteis nos casos em que os participantes trocam muitas actualizações de estado durante um longo período de tempo, para mitigar o custo inicial de criar um canal e implantar um contracto de juiz.
 
@@ -41,12 +37,9 @@ As sidechains (correntes laterais) são redes blockchain separadas, compatíveis
 Ao contrário das state channels, as transacções que ocorrem numa sidechain não são privadas entre os participantes de uma transacção. Elas são publicadas na rede sidechain e, portanto, visíveis para qualquer pessoa que tenha acesso à ledger. Alice e Bob não precisam estar disponíveis o tempo todo, e não há custos administrativos extras para adicionar ou remover participantes. A criação de uma sidechain, no entanto, representa um grande esforço, pois significa construir toda uma infraestrutura a partir do zero.
 
 
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
+***
+![Sidechains](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/Sidechains%20(PT).png)
+***
 
 A sidechain interage com a camada de cálculo na mainchain e requer que os tokens sejam trancados para facilitar as disputas. Um grupo de servidores (federação) medeia entre uma mainchain e suas sidechains e determina quando os tokens que um utilizador utilizou são trancados e libertados. Isto adiciona outra camada de segurança entre a mainchain e a sidechain. A federação é selecionada pelos desenvolvedores da sidechain. No entanto, tal federação adiciona outra camada entre a corrente principal e a sidechain e pode introduzir mais vectores de ataque. Aqui está uma lista selecionada de soluções sidechain para várias redes blockchain com diferentes graus de maturidade e sucesso: "Bitcoin Codex", "Bitcoin Extended", "[Elements Projects](https://elementsproject.org/)", "[Hivemind](http://bitcoinhivemind.com/)", "[Loom](https://loomx.io/)", "[Liquid"](https://blockstream.com/liquid/), "[Mimblewimble"](https://github.com/mimblewimble/grin), "[Plasma](https://plasma.io/)", "[Poa Network](https://poa.network/)", ou "[Rootstock"](https://www.rsk.co/). 
 
