@@ -9,7 +9,7 @@ As DAOs são co-dirigidas pelos agentes humanos agindo como operadores de nós, 
 
 
 ***
-![Governance and steering of Cryptoeconomic Networks](https://github.com/sherminvo/TokenEconomyBook/blob/main/imgs/31_GvernanceSteeringOfBlockchainNetworks.png)
+![Governance and steering of Cryptoeconomic Networks](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/31_GvernanceSteeringOfBlockchainNetworks%20(PT).png)
 ***
 
 Embora as estruturas de governação dos Estados-Nação tivessem séculos para evoluir e amadurecer, as redes de blockchain só existem há doze anos e muitas questões de governação em torno de como conduzir as mudanças de protocolo ainda estão por resolver. O que podemos ver da breve história das redes de blockchain é que, embora os protocolos de blockchain e os contractos inteligentes sejam uma grande ferramenta para substituir a burocracia em grande escala, na sua forma actual, são uma ferramenta insuficiente quando confrontados com "incógnitas desconhecidas" em ambientes complexos de múltiplas partes interessadas. Os contractos inteligentes só podem ser tão inteligentes como as pessoas que os desenvolveram e auditaram, com base na informação, práticas de codificação e cadeias de ferramentas disponíveis para estas pessoas no momento da codificação. A administração algorítmica da lógica de negócio e das regras de governança só podem, portanto, representar conhecimentos conhecidos, e desconhecidos, mas não desconhecidos, que são o resultado de: (i) condições que mudam com o tempo; (ii) erro humano; ou (iii) assimetrias de informação em ambientes complexos de múltiplas partes interessadas.  
