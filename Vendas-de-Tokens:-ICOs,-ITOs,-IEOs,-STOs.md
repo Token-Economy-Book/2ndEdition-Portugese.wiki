@@ -9,13 +9,9 @@ Antes de lançar uma venda de tokens, os seus promotores apresentavam o chamado 
 É importante salientar que a blockchain Bitcoin nunca teve uma venda antecipada de tokens e que os tokens Bitcoin são continuamente cunhados cada vez que um bloco de transacções é criado (leia mais: Parte 1 - Bitcoin, Blockchain, & outros DLTs, Parte 4 - Tokens Com Propósito). Ao contrário dos tokens blockchain nativos que são emitidos via _Proof-of-Work_, e que incentivam contribuições individuais à rede para mantê-la segura, as vendas de tokens introduziram um mecanismo estático para emissão de tokens contra um fee financeiro directo, antes de o projecto se tornar operacional. Os tokens seriam criados apenas uma vez, antes do lançamento do projecto, e emitidos para os investidores. Em tal configuração, uma certa parte da oferta de tokens, ou mesmo toda a oferta de tokens, é emitida antes do lançamento de um projecto, em muitos casos, mesmo antes de qualquer código ser escrito.
 
 
-
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
+***
+![P2P Token Sales](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/20_P2PToken%20Sales%20(PT).png)
+***
 
 
 **História da Venda de Tokens**
@@ -38,17 +34,9 @@ Independentemente dos sentimentos actuais do mercado, as vendas de tokens tornar
 
 À medida que os mercados se consolidavam e os reguladores se aproximavam, as vendas de tokens começaram a diferenciar entre os tipos de tokens que emitiam. As ofertas de tokens de títulos (_STO – Security Token Offering_) são ofertas que emitem tokens classificados como títulos. Os tokens de títulos são uma nova e interessante classe de tokens que oferecem uma lógica de negócio integrada e em conformidade com os requisitos regulamentares, tais como _Know Your Customer_ (KYC) e _Anti-Money Laundering_ (AML). A capacidade de fraccionar facilmente a propriedade de um token de títulos permite novos níveis de investimentos fraccionários em segurança, o que permitirá novos e mais personalizados tipos de activos e derivados. Qualquer investidor de retalho pode deter uma carteira de investimentos de qualidade, que até agora só era acessível a empresas de private equity. Órgãos reguladores de diversos países já fizeram declarações ou aprovaram regulamentações, e muitos outros países estão a segui-los. Além disso, assistimos ao surgimento de uma gama de prestadores de serviços especializados em tokens de segurança, desde advogados a consultores de investimento, seguradoras e serviços de custódia. A regulamentação explícita dos tokens de segurança pode proporcionar mais certeza não apenas para os investidores (proteção ao investidor), mas também para os empresários, que por muito tempo tiveram que lidar com contas bancárias congeladas e receio de litígios, devido à incerteza de se o seu projecto ou token violou ou não algum tipo de regulamentação (leia mais: Parte 4 - Tokens de Activos & Propriedade Fraccionária).
 
-
-
-
-### 
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
-
+***
+![History of Token Sales](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/25_HistoryOfTokens%20(PT).png)
+***
 
 ### Tipos de Vendas de Tokens
 
