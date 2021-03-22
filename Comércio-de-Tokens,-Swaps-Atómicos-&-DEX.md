@@ -28,15 +28,9 @@ Os swaps atómicos requerem que (i) ambas as partes do swap precisem descarregar
 
 Apesar dos swaps atómicos permitirem a troca de tokens P2P, eles não resolvem o problema da coincidência de vontades. Eles só serão úteis para pessoas que conhecem outras pessoas dispostas a comprar a quantidade exata de tokens que se quer vender exactamente ao mesmo tempo em que se quer vendê-las. A probabilidade de isto acontecer para investidores de retalho é bastante baixa. As exchanges descentralizadas que usam swaps atómicos poderiam resolver ambos os problemas.
 
-
-
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
+***
+![Atomic Swaps](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/24_AtomicSwaps%20(PT).png)
+***
 
 **Exchanges Descentralizadas** 
 
