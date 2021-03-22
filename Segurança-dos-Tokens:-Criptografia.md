@@ -24,13 +24,9 @@ A rede Bitcoin utiliza fundamentalmente hashes em combinação com assinaturas d
 
 <p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-
-![alt_text](images/image1.png "image_tooltip")
-
-
-
-## 
-
+***
+![Symmetric Cryptography vs. Assymmetric Cryptography](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/06_Symmetric_Assymmetric_Cryptography%20(PT).png)
+***
 
 ### Criptografia de Chave Pública
 
@@ -83,16 +79,9 @@ Quando lançada pela primeira vez, uma carteira Bitcoin gera um par de chaves co
 
 As assinaturas digitais na rede Bitcoin e em redes Blockchain similares são realizadas através de um software de carteira. Similar a uma assinatura manuscrita, uma assinatura digital é usada para verificar que você é quem você diz ser. Implementadas correctamente, são mais difíceis de forjar do que assinaturas manuscritas. As assinaturas digitais são utilizadas há décadas, principalmente no contexto de transacções financeiras, licenças de software ou software de gestão de contractos. Em redes Blockchain, as assinaturas digitais são usadas para a autenticação (prova de que o remetente dos tokens é, de facto, o remetente) e integridade da transacção (ou seja, a quantidade de tokens enviados). A chave privada é usada para assinar transacções de tokens. A chave pública é utilizada pelos nós de validação na rede para verificar a assinatura. Desta forma, uma carteira não pode fingir ser outra carteira. Isto também é referido como "não-repúdio". Praticamente falando, isto significa que outra pessoa não pode fingir que controla a sua carteira, a menos que tenha a sua chave privada. 
 
-
-
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
-
+***
+![Generation of keys and adresses](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/04_GenerationKeysAdresses_alt%20(PT).png)
+***
 
 ## Tipos de Carteiras & Gestão de Chaves
 
@@ -112,14 +101,9 @@ Uma solução mais autónoma para o problema da perda das suas chaves privadas p
 
 Assinaturas em anel, assinaturas colectivas e "_Shamir's Secret Sharing_"[^7] são exemplos de algoritmos criptográficos alternativos que precisam ser habilitados pelas redes Blockchain e suportados pelo software de carteira para permitir a co-assinatura de transacções. As co-assinaturas são uma característica importante que permite transferir a custódia dos seus tokens para outra pessoa (um banco ou uma Exchange que gere os seus tokens), gestão colectiva de activos (em casos de propriedade colectiva do mesmo activo ou gestão colectiva como no caso de um DAO, Organização Autónoma Descentralizada), ou recuperação de chave social. Os Capítulos 3 e 4 deste livro aprofundarão os aspectos da gestão de tokens e casos de uso de tokens, onde o papel das carteiras se tornará mais tangível.
 
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
-
+***
+![DigitalSignatures BlockchainWallets](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/03_DigitalSignatures_BlockchainWallets%20(PT).png)
+***
 
 ### O Envio dos Tokens
 
