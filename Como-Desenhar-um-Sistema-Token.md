@@ -14,14 +14,9 @@ Enquanto a comunidade de "engenharia token" aponta para a necessidade de prátic
 
 Parece haver um consenso crescente da necessidade de usar o termo "engenharia" no sentido mais amplo, quando se projeta um sistema token. A Web3 com seus livros-razão distribuídos e contractos inteligentes fornece uma camada de governança e uma camada económica para a Internet. Se algo der errado, os danos colaterais são elevados, como vimos com os ataques exploratórios à "TheDAO" em 2016 ou aos contractos multi-assinatura "Parity" em 2017, que resultou em milhões de Euros drenados de um ou mais contractos inteligentes, ou os mais recentes DeFi Hacks de 2020. Portanto, sugiro que façamos uma distinção explícita entre os aspectos de "engenharia técnica", "engenharia jurídica", "engenharia económica" e "engenharia ética" de um token. 
 
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
-
+***
+![Token Engineering Aspects](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/27_TokenEngineeringAspects%20(PT).png)
+***
 
 ### Engenharia Técnica
 
@@ -41,18 +36,9 @@ Os "tokens de aplicação" são geridos por uma ledger distribuída subjacente e
 
 <span style="text-decoration:underline;">Standards</span>: O processo de engenharia técnica pode escolher a partir de uma lista crescente de contractos token standardizados. Os padrões token usados dependem das propriedades que um token deve ter (privacidade, fungibilidade, transferibilidade, data de expiração), e as propriedades dependem da finalidade do token, levando em conta todas as restrições económicas, legais ou éticas.
 
-
-### 
-
-
-### 
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
-
+***
+![Token Engineering](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/28_TokenEngineering%20(PT).png)
+***
 
 ### Engenharia Jurídica
 
