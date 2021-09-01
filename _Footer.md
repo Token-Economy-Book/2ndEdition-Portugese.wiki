@@ -1,6 +1,5 @@
 Token Economia: Como a Web3 está a reinventar a Internet<br>
-Translated from "Token Economy: How the Web3 reinvents the Internet"<br>
-Second edition, first amended printing, Nov 2020. The first edition was published by BlockchainHub Berlin https://blockchainhub.net in June 2019 under the title “Token Economy: How Blockchain & Smart contracts revolutionize the Economy” and had two amended editions.
+Traduzido de “Token Economy: How the Web3 reinvents the Internet”, Segunda Edição, Junho 2020. A primeira edição foi publicada pela BlokchcianHub Berlin em Junho de 2019 sob o título "Token Economy: How Blockchain & Smart contracts revolutionize the Economy" e teve duas edições alteradas.
 
 * Edição portuguesa gratuita: https://github.com/Token-Economy-Book/PortugeseTranslation/wiki<br>
 * Amazon (tapa blanda & ebook): https://bit.ly/tkn3cnmyPT
