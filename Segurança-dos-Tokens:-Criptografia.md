@@ -52,19 +52,29 @@ Hashing é um método para transformar grandes quantidades de dados em números 
 
 ~
 
-Hash da frase **Como comprar bitcoin?**
+Hash da frase 
 
-7aad18ae046a7d61e4ac036e5a4c80e219a82afbe512eb68cc2af9023bd58b16
+** Como comprar bitcoin?**
 
-Hash da frase **Como comprar bitcoin**
+7aad18ae046a7d61e4ac036e5a4c80e219a82afbe512eb68cc2af9023bd58b16 
 
-ce30373bb1abc6569b1b0c44b4dccb88804ae4dfd6810b28b68bd5d390ebd897
+~
 
-Hashing do Hash produz:
+Hash da frase  
+
+**Como comprar bitcoin**
+
+ce30373bb1abc6569b1b0c44b4dccb88804ae4dfd6810b28b68bd5d390ebd897 
+
+~ 
+
+ Hashing do Hash da frase ** Como comprar bitcoin**
+produz:
 
 c7937d9e01560029b6584395dc96a2f219f22b8c91afe74fdc806a663bbc4efc
 
-**~**
+~
+
 
 O efeito avalanche descreve o comportamento de uma função matemática onde mesmo uma ligeira alteração numa cadeia de entrada deve causar uma mudança drástica no valor do hash resultante. Isto significa que se alguém adicionar apenas uma palavra, ou mesmo uma vírgula, a um documento de várias centenas de páginas, o hash desse documento irá mudar. O valor de hash de um documento pode, portanto, servir como um gêmeo criptográfico do documento, e é por isso que ele é frequentemente referido como "impressão digital". Como resultado disso, não é necessário encriptar o documento inteiro com a chave privada do remetente, pois isso consome tempo, largura de banda e dinheiro. Em vez disso, é possível calcular o valor do hash do documento.
 
