@@ -73,7 +73,7 @@ Na Web3, o estado da rede (representada pela ledger de todas as transacções re
 ~  \
 Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de back-end, introduzindo uma camada de Estado universal. É um conjunto de protocolos liderados por uma rede blockchain ou ledger distribuída similar, que pretende reinventar como a Internet é conectada na infraestrutura. A Web3 combina as funções do sistema da Internet com as funções do sistema de computadores. \
 ~  \
-_Ao contrário das aplicações centralizadas que funcionam num único computador, as aplicações descentralizadas funcionam numa rede P2P de computadores. Existem desde o advento das redes P2P. Aplicações descentralizadas não precisam necessariamente de correr em cima de uma rede blockchain.  \
+Ao contrário das aplicações centralizadas que funcionam num único computador, as aplicações descentralizadas funcionam numa rede P2P de computadores. Existem desde o advento das redes P2P. Aplicações descentralizadas não precisam necessariamente de correr em cima de uma rede blockchain.  \
 ~  \
 Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele usa as mesmas tecnologias para renderizar uma página web ou um aplicativo móvel (como HTML, CSS, Javascript), mas comunica-se com uma rede blockchain em vez de um servidor e, no caso de redes de contractos inteligentes, através dos chamados “smart contracts”. A carteira também gerencia o par de chaves público-privadas e o endereço blockchain, para fornecer uma identidade única para os nós da rede e permitir que eles interajam com a rede. \
 ~ 
