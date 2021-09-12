@@ -1,6 +1,4 @@
-_**Numa venda de tokens, os contractos inteligentes são utilizados para emitir tokens criptográficos em exchanges de tokens existentes inteiramente P2P. Ao contrário dos tokens blockchain nativos que são cunhados após a extracção bem sucedida de um bloco (prova de trabalho), em contrapartida das contribuições individuais à rede de forma a mantê-la segura, a venda de tokens introduziu um mecanismo estático para a emissão de tokens contra um fee financeiro directo, muitas vezes mesmo antes de o projecto estar operacional.**_
-
-~
+> _**Numa venda de tokens, os contractos inteligentes são utilizados para emitir tokens criptográficos em exchanges de tokens existentes inteiramente P2P. Ao contrário dos tokens blockchain nativos que são cunhados após a extracção bem sucedida de um bloco (prova de trabalho), em contrapartida das contribuições individuais à rede de forma a mantê-la segura, a venda de tokens introduziu um mecanismo estático para a emissão de tokens contra um fee financeiro directo, muitas vezes mesmo antes de o projecto estar operacional.**_
 
 As vendas de tokens permitem a emissão de tokens criptográficos em troca de tokens existentes, inteiramente P2P. Elas tornaram-se populares com o advento da rede Ethereum. Qualquer pessoa pode emitir e vender tokens com um contracto inteligente. Essas primeiras vendas de tokens eram chamadas de _Initial Coin Offerings_ (ICOs), mas à medida que o termo "token" se tornou mais comum, ofertas de tokens ou ITOs (_Initial Token Offerings_), e nos casos específicos de títulos, STOs (_Security Token Offering_), tornaram-se o termo adoptado. A ideia principal dessas vendas de tokens era financiar novos projectos através da pré-venda de tokens a apoiantes desses projectos. Esses tokens normalmente seriam trocados por BTC e ETH, já que ambos oferecem alta liquidez de mercado e são mais fáceis de trocar por moedas fiat. Ao contrário das ofertas públicas iniciais (IPOs) altamente reguladas, muitas das primeiras ICOs eram conduzidas sem advogados, intermediários financeiros ou aprovação regulatória e, portanto, pareciam mais semelhantes ao crowdfunding. Os primeiros apoiantes eram muitas vezes cripto-entusiastas, e não investidores profissionais. Com o tempo, os investidores profissionais começaram a interessar-se por essas vendas de tokens tendo em vista os altos retornos dos investimentos possíveis nos bull market de 2015 a 2017.
 
@@ -78,8 +76,9 @@ As vendas de tokens podem ser emitidas a um preço fixo no decorrer da duração
 ~  \
 Numa IEO, a exchange de tokens fornece a infraestrutura, incluindo o processo KYC, e supervisiona a venda de tokens. Os emissores de tokens enviam os seus tokens à exchange, que depois vende os tokens aos investidores em troca de outros tokens ou dinheiro "fiat". Os emissores de tokens podem reduzir as despesas de organização e a burocracia relacionada com o registo para a venda de tokens junto das autoridades reguladoras e aproveitar a base existente de utilizadores da exchange, reduzindo os esforços de marketing. \
 ~  \
-As IEOs oferecem uma maneira mais conveniente de conduzir uma venda de tokens, ao mesmo tempo que listam automaticamente o token para negociação futura nessa exchange. Isso reduz o risco da possibilidade de os tokens poderem nunca vir a ser listados.  As ofertas iniciais de exchange oferecem também mais flexibilidade aos investidores, uma vez que eles não são forçados a pagar com um token em particular, podendo potencialmente pagar com qualquer um dos tokens que eles já tenham depositado nessa exchange. \
-~ 
+As IEOs oferecem uma maneira mais conveniente de conduzir uma venda de tokens, ao mesmo tempo que listam automaticamente o token para negociação futura nessa exchange. Isso reduz o risco da possibilidade de os tokens poderem nunca vir a ser listados.  As ofertas iniciais de exchange oferecem também mais flexibilidade aos investidores, uma vez que eles não são forçados a pagar com um token em particular, podendo potencialmente pagar com qualquer um dos tokens que eles já tenham depositado nessa exchange.
+
+***
 
 ### Referências do Capítulo & Leitura Adicional
 * Alethio: “A Retrospective of the EOS Token Sale”, Oct 25, 2018: https://media.consensys.net/a-retrospective-of-the-eos-token-sale-172d3437932b
@@ -119,7 +118,7 @@ As IEOs oferecem uma maneira mais conveniente de conduzir uma venda de tokens, a
 * SEC, USA: https://www.sec.gov/ICO
 * MAS, Singapore: http://www.mas.gov.sg
 
-
+***
  
 ### Notas de rodapé
 [^1]: O telegram cancelou a venda pública do seu token depois de angariar mais de 1,7 mil milhões de USD numa pré-venda privada, o que normalmente permite aos VCs e aos grandes investidores comprar tokens a preços mais baixos. Não está claro se eles já levantaram o suficiente ou se questões regulatórias os forçaram a abandonar uma venda pública. Os relatórios afirmam que menos de 200 investidores financiaram a soma total.
