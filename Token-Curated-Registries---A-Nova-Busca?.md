@@ -1,6 +1,4 @@
-_**Os Registos de Tokens de  Curadoria fornecem um mecanismo de mercado para a curadoria de conteúdos que poderia complementar os serviços de curadoria centralizada. Os Tokens são aqui utilizados como incentivos económicos para curadoria de listas, ou para classificarem termos de ranking a informação numa tal lista, incluindo alimentação de conteúdos numa rede social ou algoritmos de recomendação para plataformas de comércio electrónico.**_
-
-~
+> _**Os Registos de Tokens de  Curadoria fornecem um mecanismo de mercado para a curadoria de conteúdos que poderia complementar os serviços de curadoria centralizada. Os Tokens são aqui utilizados como incentivos económicos para curadoria de listas, ou para classificarem termos de ranking a informação numa tal lista, incluindo alimentação de conteúdos numa rede social ou algoritmos de recomendação para plataformas de comércio electrónico.**_
 
 As listas e registos provaram ser uma ferramenta útil para organizar, classificar e compartilhar informações. Usamos listas para nossos processos diários de tomada de decisão, tais como "melhores livros", "melhores restaurantes", "melhores universidades", "tokens para investir", "melhores filmes", "melhores filmes clássicos", "melhores filmes de terror", "melhores produtos classificados de uma determinada categoria de uma plataforma de comércio eletrônico", "melhor orçamento ou hotel de luxo numa região". Estas listas ou registos podem ser privados ou públicos e são normalmente geridos de forma centralizada. Pode-se usar listas brancas ou listas negras para filtrar informações relevantes. Qualquer jornal e revista é também uma lista com curadoria de informações relevantes. Seja uma notícia diária ou uma revista de moda, o conteúdo dessas publicações é cuidadosamente selecionado e classificado, destacando informações mais importantes na capa e nas primeiras páginas, e não no meio ou no fim. Tal filtragem é o resultado de um processo de curadoria de terceiros, o que é útil na medida em que os leitores poupam eles próprios muito tempo a pesquisar e a filtrar a informação. O processo de curadoria é terceirizado para os editores, que são confiáveis para curar com diligência. 
 
@@ -102,8 +100,9 @@ _Foram identificados vários vectores de ataque, tais como "trolling", "madman a
 ~ \
 _O TCR só pode ser bem sucedida se (i) existir uma resposta objectiva à questão da lista e se (ii) a resposta for publicamente observável. As questões subjectivas não podem ser respondidas com precisão por um mecanismo objectivo. As listas que são propensas a gostos ou opiniões subjectivos necessitam de um sinal de coordenação mais forte, o que exigiria um conjunto bem definido de curadores com valores bem alinhados. A combinação de TCRs com sistemas de reputação social poderia acrescentar o contexto necessário a um TCR na resolução deste problema, e mitigar alguns vectores de ataque dos TCRs clássicos. \
 ~  \
-As propostas alternativas aos TCR objectivos e subjectivos são:  (i) Ordered TCRs, (ii) Graded TCRs, (iii) Layered TCRs, (iv) Nested TCRs, (v) Combinatorial TCRs, or (vi) Continuous Token-Curated Registries. Mitigam alguns dos vectores de ataque descritos acima, ou acrescentam qualidade de informação à lista. As suas regras de governança de token variam. \
-~
+As propostas alternativas aos TCR objectivos e subjectivos são:  (i) Ordered TCRs, (ii) Graded TCRs, (iii) Layered TCRs, (iv) Nested TCRs, (v) Combinatorial TCRs, or (vi) Continuous Token-Curated Registries. Mitigam alguns dos vectores de ataque descritos acima, ou acrescentam qualidade de informação à lista. As suas regras de governança de token variam. 
+
+***
 
 
 ### Referências de Capítulo & Leitura Adicional
