@@ -1,6 +1,4 @@
-_**As exchanges de tokens oferecem serviços para aqueles que querem comprar e vender tokens. Actuam como intermediários de confiança e criadores de mercado. Embora sejam um interveniente importante nesta nova token economia, continuam a ser predominantemente centralizadas, o que as torna vulneráveis a hacks, má gestão, volatilidade de volume, ou censura. Os swaps atómicos e as trocas descentralizadas tentam mitigar estes riscos.**_
-
-~
+> _**As exchanges de tokens oferecem serviços para aqueles que querem comprar e vender tokens. Actuam como intermediários de confiança e criadores de mercado. Embora sejam um interveniente importante nesta nova token economia, continuam a ser predominantemente centralizadas, o que as torna vulneráveis a hacks, má gestão, volatilidade de volume, ou censura. Os swaps atómicos e as trocas descentralizadas tentam mitigar estes riscos.**_
 
 Pese embora as redes blockchains e outras ledgers distribuídas permitam a transferência de tokens sem intermediários, elas só permitem o envio de tokens de uma carteira da rede para outra carteira da rede. Um token só pode ser gerido por um tipo de rede e não se pode movimentar nativamente entre redes distintas por razões de interoperabilidade. Como resultado, a compra e venda de tokens ainda requer os serviços de exchanges de tokens. Várias exchanges online oferecem esses serviços e agem como intermediários confiáveis. Elas assemelham-se a bancos online que tomam os tokens dos seus clientes à sua custódia e gerem a negociação de tokens entre utilizadores dentro das suas plataformas.
 
@@ -55,8 +53,10 @@ Os swaps atómicos não resolvem o problema da "coincidência de vontades". Apen
 ~  \
 As exchanges descentralizadas (DEX) são aplicações descentralizadas que funcionam numa ledger distribuída para permitir que os utilizadores negoceiem tokens sem a necessidade de uma instituição que compense as liquidações. A transacção é liquidada directamente pelas ledgers (on-chain). Combinam trocas atómicas com algoritmos de correspondência para mitigar o problema da coincidência de vontades. \
 ~  \
-Uma exchange totalmente descentralizada faria uso de swaps atómicos, ou métodos semelhantes, com uma camada de transparência adicional que permitisse o comércio entre dois proprietários aleatórios de tokens que não se conhecessem, pudessem viver em países diferentes, e não soubessem de outra forma de como se encontrar um ao outro. \
-~
+Uma exchange totalmente descentralizada faria uso de swaps atómicos, ou métodos semelhantes, com uma camada de transparência adicional que permitisse o comércio entre dois proprietários aleatórios de tokens que não se conhecessem, pudessem viver em países diferentes, e não soubessem de outra forma de como se encontrar um ao outro.
+
+***
+
 
 ### Referências do Capítulo e Leitura Adicional 
 * Borkowski, Michael; McDonald, Daniel; Ritzer, Christoph; Schulte, Stefan: “Towards Atomic Cross-Chain Token Transfers: State of the Art and Open Questions within TAST”, Pantos GmbH Vienna, May 2018, revised version 1.2, August 2018, retrieved from: https://www.dsg.tuwien.ac.at/projects/tast/pub/tast-white-paper-1.pdf
@@ -79,6 +79,8 @@ Uma exchange totalmente descentralizada faria uso de swaps atómicos, ou método
 * Poloniex: https://poloniex.com/
 * Radar Relay: https://radarrelay.com/
 * WavesDex: https://wavesplatform.com/products-exchange
+
+***
 
 
 ### Notas de rodapé
