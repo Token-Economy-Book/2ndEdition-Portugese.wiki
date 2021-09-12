@@ -1,7 +1,5 @@
 
-_**Os serviços de financiamento descentralizados utilizam contractos inteligentes para criar mercados bilaterais em prol de um sistema de crédito e financiamento P2P. Qualquer activo não bancário, como commodities, títulos, bens imóveis, obras de arte, ou quotas de PMEs poderia, no futuro, ser tokenizado e colateralizado, o que poderia levar a uma convergência dos mercados financeiros e da economia real.**_
-
-~
+> _**Os serviços de financiamento descentralizados utilizam contractos inteligentes para criar mercados bilaterais em prol de um sistema de crédito e financiamento P2P. Qualquer activo não bancário, como commodities, títulos, bens imóveis, obras de arte, ou quotas de PMEs poderia, no futuro, ser tokenizado e colateralizado, o que poderia levar a uma convergência dos mercados financeiros e da economia real.**_
 
 A execução dos serviços de crédito e de empréstimo com base em contractos inteligentes tem custos operacionais mais baixos do que os serviços financeiros legados, uma vez que a verificação da conformidade poderia ser executada na hora. Numa configuração totalmente descentralizada, os serviços financeiros P2P requerem apenas uma carteira criptográfica, sem sistemas complexos de identificação. Eles permitem maior controlo, segurança e inclusão. Segurança e controlo referem-se ao facto de alguém poder escolher serviços não privativos onde esse alguém mantém controlo das suas chaves privadas.[^1] Inclusão refere-se ao facto de esses serviços, que actualmente são complementares aos nossos sistemas financeiros actuais, poderem conceder acesso a indivíduos que antes teriam sido excluídos dos serviços financeiros. É útil relembrar que existem na actualidade diversas comunidades ao redor do mundo privadas do acesso a bancos ou a serviços financeiros.
 
@@ -69,9 +67,10 @@ Os Empréstimos Flash são um tipo específico de empréstimo P2P que é válido
 ~  \
 Os Ataques Flash referem-se a vectores de ataque de capital intensivo a serviços financeiros descentralizados permitidos por empréstimos flash. Os mutuários de empréstimos flash podem alavancar quantidades quase ilimitadas de fundos para lucrar com as possibilidades de arbitragem através da codificação de todas as etapas do mesmo contracto inteligente, e lucrar através do empréstimo de tokens a um preço baixo, vendendo depois a um preço mais elevado antes de reembolsar o empréstimo. Todo este processo pode ser realizado on-chain dentro da mesma transacção. \
 ~  \
-Na indústria financeira actual, tal manipulação de mercado só pode ser conduzida por indivíduos ou instituições com muitos activos. De certa forma, os empréstimos instantâneos democratizam a manipulação de mercado. \
-~ 
+Na indústria financeira actual, tal manipulação de mercado só pode ser conduzida por indivíduos ou instituições com muitos activos. De certa forma, os empréstimos instantâneos democratizam a manipulação de mercado.
 
+
+***
 
 ### Referências do Capítulo & Leitura Adicional
 * Asolo, Bisade: "What is Uniswap? A Detailed Beginner’s Guide," MyCryptopedia, March 28 2019, https://www.mycryptopedia.com/what-is-uniswap-a-detailed-beginners-guide/
@@ -113,12 +112,13 @@ Na indústria financeira actual, tal manipulação de mercado só pode ser condu
 * Salt: https://saltlending.com/
 * Uniswap: https://uniswap.io/
 
+***
 
 ### Notas de rodapé
 [^1]:  A realidade no futuro próximo, no entanto, poderá ser mais complexa devido aos requisitos regulamentares, que muito provavelmente irão supervisionar este cenário ainda incipiente.
 
 [^2]:  "Atomicidade das transacções atómicas" é um termo informático que se refere a sistemas de base de dados onde uma série de operações de base de dados pode ser programada de forma a que tudo ocorra, ou que nada ocorra. Ou todas as transacções (neste caso, dentro do contracto inteligente) são executadas ou nenhuma delas é executada. Isso impede actualizações parciais do sistema de base de dados. 
 
-[^3]: [https://samczsun.com/taking-undercollateralized-loans-for-fun-and-for-profit/](https://samczsun.com/taking-undercollateralized-loans-for-fun-and-for-profit/)
+[^3]: Samczsun plog post:[https://samczsun.com/taking-undercollateralized-loans-for-fun-and-for-profit/](https://samczsun.com/taking-undercollateralized-loans-for-fun-and-for-profit/)
 
-[^4]: [https://twitter.com/tayvano_/status/1229708599867232256](https://twitter.com/tayvano_/status/1229708599867232256)
+[^4]: Taylor Monahan tweet:[https://twitter.com/tayvano_/status/1229708599867232256](https://twitter.com/tayvano_/status/1229708599867232256)
