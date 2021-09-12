@@ -230,7 +230,7 @@ Sun, Yi; Zhang, Yan: "Privacidade em Cryptocurrencies": An Overview", Medium, Oc
 
 [^7]: A reencriptação por proxy permite que alguém transforme textos criptográficos de uma chave pública para outra sem aprender nada sobre a mensagem subjacente.
 
-[^8]: "O artigo 30(I) da Lei nº 2004-575 de 21 de junho de 2004 sobre a confiança na economia digital prevê que o uso de meios de criptologia é livre" [2]..
+[^8]: "O artigo 30(I) da Lei nº 2004-575 de 21 de junho de 2004 sobre a confiança na economia digital prevê que o uso de meios de criptologia é livre."
 
 [^9]: Morozov tem sido cético quanto à capacidade da Internet de tornar o mundo mais "democrático", referindo-se a ele como "ciber-utopismo". Em vez disso, ela pode ser usada para controlo de informação e engenharia social. Ele afirma que a Internet fornece ferramentas poderosas para "vigilância em massa, repressão política e difusão de propaganda nacionalista e extremista". Ele apela para uma perspectiva mais sócio-económica da tecnologia e critica os "libertários da internet" por suas afirmações muitas vezes irrefletidas sobre a natureza da internet e a descreve como pseudo-aberta, pseudo-disruptiva e pseudo-inovadora.
 
