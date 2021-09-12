@@ -1,6 +1,4 @@
-_**A estabilidade de valor é uma das funções mais importantes do dinheiro para que possa cumprir o seu objectivo como unidade de conta. Os tokens estáveis são concebidos para representar uma reserva de valor, meio de troca e unidade de conta, tendo um valor estável contra outra moeda ou mercadoria, e podem resolver um grande estrangulamento quanto à adopção em massa de tokens enquanto meio de troca.**_
-
-~
+> _**A estabilidade de valor é uma das funções mais importantes do dinheiro para que possa cumprir o seu objectivo como unidade de conta. Os tokens estáveis são concebidos para representar uma reserva de valor, meio de troca e unidade de conta, tendo um valor estável contra outra moeda ou mercadoria, e podem resolver um grande estrangulamento quanto à adopção em massa de tokens enquanto meio de troca.**_
 
 Aviso: Alguns dos exemplos mencionados abaixo, tal como "_Tether_" e "_DAI_", estão sujeitos a actualizações frequentes ou eventos actuais. Certos detalhes mencionados no capítulo seguinte podem, portanto, estar já desactualizados no momento da leitura deste livro. O conteúdo deste capítulo está estruturado de forma a pintar o grande quadro das complexidades da concepção de tokens estáveis, independentemente de mudanças futuras.
 
@@ -96,8 +94,10 @@ Os tokens estáveis são blocos de construção indispensáveis para uma próspe
 ~  \
 É pouco provável que as empresas e negócios em geral aceitem tokens em grande escala se o seu valor puder baixar drasticamente num curto espaço de tempo, ou se não houver outras formas de mitigar este risco. \
 ~  \
-Os tokens estáveis podem não ser a única solução para a volatilidade dos preços dos mesmos. Os seguros ou derivados financeiros poderiam fornecer alternativas ou pelo menos métodos complementares para mitigar a volatilidade dos preços. O hedging (cobertura de risco cambial) é uma estratégia de investimento que pode ser utilizada para reduzir o risco financeiro, equilibrando as posições no mercado para proteger contra as volatilidades dos preços. Uma combinação de aplicações DeFi poderia ser utilizada para criar tais derivados P2P e soluções de hedging. \
-~ 
+Os tokens estáveis podem não ser a única solução para a volatilidade dos preços dos mesmos. Os seguros ou derivados financeiros poderiam fornecer alternativas ou pelo menos métodos complementares para mitigar a volatilidade dos preços. O hedging (cobertura de risco cambial) é uma estratégia de investimento que pode ser utilizada para reduzir o risco financeiro, equilibrando as posições no mercado para proteger contra as volatilidades dos preços. Uma combinação de aplicações DeFi poderia ser utilizada para criar tais derivados P2P e soluções de hedging. 
+
+***
+
 
 ### Referências do Capítulo e Leitura Adicional
 * Bech, M; Garratt, R.: "Central bank cryptocurrencies", BIS Quarterly Review, Setembro, pp 55-70, 2017
@@ -160,6 +160,8 @@ Os tokens estáveis podem não ser a única solução para a volatilidade dos pr
 * Topl: https://topl.co/
 * TrueUSD: https://www.trusttoken.com/trueusd
 * Unum: https://unum.one/
+
+***
 
 ### Notas de rodapé
 [^1]:  PEG, ou Índice de preço sobre lucro em crescimento, mede a relação entre o índice preço/lucro e o crescimento anual de um activo, revelando como esse activo está cotado pelo mercado. Quanto mais baixo o PEG, mais barato está o activo, considerando uma taxa de crescimento anual.
