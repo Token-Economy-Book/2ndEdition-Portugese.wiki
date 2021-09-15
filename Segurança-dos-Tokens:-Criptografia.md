@@ -1,6 +1,4 @@
-_**A criptografia é uma ferramenta importante para a gestão segura de tokens numa rede de actores anónimos e não confiáveis. Permite a transparência das interacções, mantendo a privacidade de todos os actores da rede. A criptografia é utilizada para identificar com confiança todos os actores da rede e é também uma parte integrante do protocolo de consenso numa rede Blockchain.**_
-
-~
+> _**A criptografia é uma ferramenta importante para a gestão segura de tokens numa rede de actores anónimos e não confiáveis. Permite a transparência das interacções, mantendo a privacidade de todos os actores da rede. A criptografia é utilizada para identificar com confiança todos os actores da rede e é também uma parte integrante do protocolo de consenso numa rede Blockchain.**_
 
 As cifras foram uma das primeiras técnicas de encriptação desenvolvidas para encriptar texto simples com cifras de substituição (onde as unidades de texto simples são substituídas por letras simples, pares de letras ou trigémeos de letras) ou cifras de transposição (onde as unidades de texto simples são reordenadas numa ordem diferente e geralmente bastante complexa). A descodificação é o processo de conversão do texto criptográfico ilegível de volta ao texto original. Uma cifra é, portanto, um par de algoritmos que cria a criptografia, bem como a desencriptação inversa: é projectada de uma forma que facilita a criptografia de uma mensagem, mas muito difícil de reverter se não se conhecer o código.
 
@@ -10,25 +8,19 @@ Para além disso, os computadores introduziram novas formas de criptografia de q
 
 Embora as primeiras tentativas de criptografar a comunicação eletrónica tenham-se concentrado em proporcionar sigilo e preservar tecnologias para as comunicações das instituições governamentais, o espectro tem-se vindo a expandir. Nas últimas décadas, as tecnologias de criptografia foram aplicadas em vários outros domínios, como comércio electrónico, pagamentos digitais, gestão de direitos digitais, gestão de senhas, verificação de integridade de mensagens, autenticação de identidade, assinaturas digitais, provas interativas e computação segura. No contexto de redes Blockchain e outros registos distribuídos, a criptografia é utilizada para fins de identificação, verificação e segurança ao nível do protocolo central. Três camadas relevantes na construção criptográfica são usadas no contexto de redes públicas de blockchain e outras tecnologias Web3: (i) funções hash, (ii) criptografia simétrica, e (iii) criptografia assimétrica (criptografia de chave pública).
 
-<span style="text-decoration:underline;">Funções Hash</span> são algoritmos matemáticos que convertem qualquer tipo de dados de tamanho arbitrário (mensagem) em dados de tamanho fixo (valor hash ou hash). A única maneira de recriar os dados originais (mensagem) a partir do hash é tentar todas as variações possíveis para ver se elas produzem uma correspondência. Embora isso seja possível, é demorado e, portanto, caro, e é por isso que é referido como uma função unidirecional. As funções de hash podem ser usadas para assegurar a integridade dos dados transmitidos e a privacidade. As suas aplicações passam por assinaturas digitais, serviços de autenticação, impressão digital, detecção de duplicados, identificação única de ficheiros ou a criação de checksums (somas de controlo) para detectar a corrupção de dados. Para serem consideradas resilientes, as funções criptográficas de hash precisam cumprir determinadas propriedades: precisam ser projectadas de forma que sejam (i) fáceis de calcular; (ii) determinísticas, significando que a mesma mensagem resulta sempre no mesmo hash; (iii) suficientemente demoradas e caras para gerar uma mensagem a partir de seu valor de hash com pura força bruta; (iv) as mais pequenas alterações no valor de entrada original devem alterar o valor de hash. Além disso, deve ser (v) inviável encontrar duas mensagens diferentes (input) com o mesmo valor de hash (output). 
+**<span style="text-decoration:underline;">Funções Hash</span>** são algoritmos matemáticos que convertem qualquer tipo de dados de tamanho arbitrário (mensagem) em dados de tamanho fixo (valor hash ou hash). A única maneira de recriar os dados originais (mensagem) a partir do hash é tentar todas as variações possíveis para ver se elas produzem uma correspondência. Embora isso seja possível, é demorado e, portanto, caro, e é por isso que é referido como uma função unidirecional. As funções de hash podem ser usadas para assegurar a integridade dos dados transmitidos e a privacidade. As suas aplicações passam por assinaturas digitais, serviços de autenticação, impressão digital, detecção de duplicados, identificação única de ficheiros ou a criação de checksums (somas de controlo) para detectar a corrupção de dados. Para serem consideradas resilientes, as funções criptográficas de hash precisam cumprir determinadas propriedades: precisam ser projectadas de forma que sejam (i) fáceis de calcular; (ii) determinísticas, significando que a mesma mensagem resulta sempre no mesmo hash; (iii) suficientemente demoradas e caras para gerar uma mensagem a partir de seu valor de hash com pura força bruta; (iv) as mais pequenas alterações no valor de entrada original devem alterar o valor de hash. Além disso, deve ser (v) inviável encontrar duas mensagens diferentes (input) com o mesmo valor de hash (output). 
 
-<span style="text-decoration:underline;">Sistemas simétricos</span>: Antes do surgimento da criptografia de chave pública, duas partes confiavam numa chave criptográfica que trocavam por um método não criptográfico, tal como reuniões secretas, envelopes selados, ou mensageiros de confiança. Se alguém quisesse comunicar-se de forma privada com outro, seria preciso encontrar-se fisicamente e concordar com uma chave secreta. No mundo das comunicações modernas, onde é necessário haver coordenação no meio de uma rede de muitos actores não confiáveis (a Internet), tais métodos não seriam viáveis. É por isso que a criptografia simétrica não é utilizada para a comunicação em redes públicas. É, no entanto, mais rápida e eficiente do que a criptografia assimétrica e, portanto, usada para criptografar grandes quantidades de dados, certas aplicações de pagamento ou geração de números aleatórios.
+**<span style="text-decoration:underline;">Sistemas simétricos</span>**: Antes do surgimento da criptografia de chave pública, duas partes confiavam numa chave criptográfica que trocavam por um método não criptográfico, tal como reuniões secretas, envelopes selados, ou mensageiros de confiança. Se alguém quisesse comunicar-se de forma privada com outro, seria preciso encontrar-se fisicamente e concordar com uma chave secreta. No mundo das comunicações modernas, onde é necessário haver coordenação no meio de uma rede de muitos actores não confiáveis (a Internet), tais métodos não seriam viáveis. É por isso que a criptografia simétrica não é utilizada para a comunicação em redes públicas. É, no entanto, mais rápida e eficiente do que a criptografia assimétrica e, portanto, usada para criptografar grandes quantidades de dados, certas aplicações de pagamento ou geração de números aleatórios.
 
-<span style="text-decoration:underline;">Sistemas Assimétricos</span>, também conhecidos como criptografia de chave pública, vieram resolver o problema de coordenação através da introdução de duas chaves, uma pública e uma privada. A chave privada só é conhecida pelo proprietário da mesma e precisa de ser mantida privada, enquanto que a chave pública pode ser fornecida a qualquer pessoa. A chave pública pode ser transmitida à rede, o que permite que qualquer pessoa na rede utilize as chaves públicas para enviar uma mensagem criptografada ao "proprietário" da chave pública. Esta mensagem criptografada só pode ser desencriptada com a chave privada do receptor. Os remetentes podem agregar a sua chave privada à mensagem para criar uma assinatura digital na mensagem. Agora, qualquer pessoa pode verificar com a chave pública correspondente à chave privada se a assinatura é válida. A forma como as chaves são geradas depende dos algoritmos criptográficos utilizados. Exemplos de sistemas assimétricos incluem RSA (_Rivest-Shamir-Adleman_) e ECC (_Elliptic-Curve Cryptography_), que também é usado em Bitcoin. O uso de criptografia assimétrica aumentou a segurança da comunicação em redes não confiáveis, como a Internet, de uma forma escalável[^1]. Os capítulos seguintes focar-se-ão no modo como a criptografia é utilizada na rede Bitcoin e em redes Blockchain similares.
+**<span style="text-decoration:underline;">Sistemas Assimétricos</span>**, também conhecidos como criptografia de chave pública, vieram resolver o problema de coordenação através da introdução de duas chaves, uma pública e uma privada. A chave privada só é conhecida pelo proprietário da mesma e precisa de ser mantida privada, enquanto que a chave pública pode ser fornecida a qualquer pessoa. A chave pública pode ser transmitida à rede, o que permite que qualquer pessoa na rede utilize as chaves públicas para enviar uma mensagem criptografada ao "proprietário" da chave pública. Esta mensagem criptografada só pode ser desencriptada com a chave privada do receptor. Os remetentes podem agregar a sua chave privada à mensagem para criar uma assinatura digital na mensagem. Agora, qualquer pessoa pode verificar com a chave pública correspondente à chave privada se a assinatura é válida. A forma como as chaves são geradas depende dos algoritmos criptográficos utilizados. Exemplos de sistemas assimétricos incluem RSA (_Rivest-Shamir-Adleman_) e ECC (_Elliptic-Curve Cryptography_), que também é usado em Bitcoin. O uso de criptografia assimétrica aumentou a segurança da comunicação em redes não confiáveis, como a Internet, de uma forma escalável[^1]. Os capítulos seguintes focar-se-ão no modo como a criptografia é utilizada na rede Bitcoin e em redes Blockchain similares.
 
 A rede Bitcoin utiliza fundamentalmente hashes em combinação com assinaturas digitais para proteger a integridade dos dados que fluem através da rede utilizando criptografia de chave pública. Além disso, os hashes são utilizados no contexto do protocolo de consenso "_Proof-of-Work_". A Bitcoin usa criptografia de chave pública, e mais especificamente, criptografia de curva elíptica. Por favor note que, redes alternativas de Blockchain e outros sistemas de ledger distribuídos podem usar ferramentas criptográficas alternativas às descritas abaixo. Algumas redes Blockchain, por exemplo, utilizam criptografia mais orientada à preservação da privacidade, como "[Zcash](https://z.cash/)" (_Zero-Knowledge-Proof_)[^2] e "[Monero](https://getmonero.org/)" (_Ring Signatures_)[^3] . A própria comunidade Bitcoin está actualmente à procura de esquemas alternativos de assinatura criptográfica que sejam mais preservadores da privacidade e mais escaláveis, por exemplo, com "_Mimblewimble_" (leia mais: Parte 3 - Tokens de Privacidade).
-
-
-
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 ***
 ![Symmetric Cryptography vs. Assymmetric Cryptography](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/06_Symmetric_Assymmetric_Cryptography%20(PT).png)
 ***
 
-### Criptografia de Chave Pública
+## Criptografia de Chave Pública
 
 A rede Bitcoin usa criptografia de chaves públicas para criar uma referência digital segura sobre a identidade de um utilizador com um conjunto de chaves criptográficas: uma chave privada e uma chave pública. Referências digitais seguras sobre quem é quem, e quem possui o quê, são a base para as transacções P2P. Em combinação com uma transacção, essas chaves criam uma assinatura digital que prova a propriedade dos tokens e permite o controlo dos mesmos com uma “_wallet_” (software de carteira). À semelhança de um cheque que é assinado à mão, e das senhas que são usadas para autenticação nos “_home banking_”, a criptografia de chaves públicas é usada para autenticar e assinar transacções de bitcoins. 
 
@@ -37,7 +29,7 @@ A chave pública é gerada matematicamente a partir da chave privada. Embora sej
 Um exemplo análogo para uma chave pública seria o exemplo de um cadeado. Se Bob quiser enviar uma mensagem a Alice, mas tiver medo que alguém a intercepte e a leia, ele pedirá a Alice para enviar o cadeado dela (destrancado) para ele, e para manter a chave do cadeado. Bob pode agora colocar a sua carta numa pequena caixa e trancá-la com o cadeado que Alice lhe enviou, fechando-o com um simples empurrão. A carta pode agora ser enviada ao redor do mundo sem ser interceptada por uma pessoa não autorizada. Somente Alice, que tem a chave do cadeado dela, pode abrir a carta. Claro que alguém poderia tentar partir a caixa com pura força bruta, em vez de usar a chave. Embora seja possível, a dificuldade dependeria da resiliência da caixa e da força da fechadura. Os mesmos princípios básicos aplicam-se à criptografia moderna.
 
 
-### Algoritmos de Segurança
+## Algoritmos de Segurança
 
 A questão crucial na criptografia de chave pública gira em torno de suposições de dureza computacional: Como se pode alargar o esforço computacional entre derivar a chave privada através da chave pública, em comparação com derivar a chave pública através da chave privada? Quão difícil é quebrar a criptografia adivinhando o resultado, quanto tempo levaria para adivinhar a chave privada, e quão caro seria? A chave privada é representada por um número, o que significa que quanto maior for o número, mais difícil é adivinhar esse número (aleatório) por alguém que não sabe o número. Se forem necessárias algumas décadas para adivinhar um número aleatório, o número é considerado seguro. No entanto, todo e qualquer algoritmo criptográfico é vulnerável a ataques de força bruta, o que se refere a adivinhar a chave privada de alguém tentando todas as combinações possíveis até que uma solução seja encontrada. À medida que os computadores vão-se tornando mais rápidos e eficientes, é preciso criar algoritmos mais sofisticados, seja usando números maiores ou inventando algoritmos mais resilientes.
 
@@ -46,34 +38,23 @@ Para garantir que seja difícil adivinhar o número, uma chave privada resilient
 Sem criptografia, não poderia haver consenso distribuído numa rede de actores que não se conhecem ou não confiam uns nos outros. À medida que os computadores ficam mais poderosos e conseguem adivinhar números mais rapidamente, os algoritmos utilizados terão de aguentar o tempo necessário e fazer face aos padrões tecnológicos em rápida evolução para manter o nível actual de segurança. Muitos investigadores e desenvolvedores argumentam que os supercomputadores, em particular os computadores quânticos, mais cedo do que tarde serão capazes de quebrar a maioria dos algoritmos convencionais de criptografia através da força bruta. Isto não é inteiramente verdade e depende do algoritmo criptográfico. Embora os computadores quânticos não sejam significativamente melhores em quebrar hashes, eles são muito mais poderosos quando se trata de curvas elípticas e factorização primária. As respostas são complexas e ainda não totalmente resolvidas. Os algoritmos criptográficos resistentes a computadores quânticos são, portanto, uma área crítica de pesquisa. Para mais detalhes sobre este tópico, veja as referências no final deste capítulo.
 
 
-### Hashing
+## Hashing
 
 Hashing é um método para transformar grandes quantidades de dados em números curtos e difíceis de adivinhar. Pode-se converter um texto ou uma figura, que representa uma sequência de bits de comprimento variável, para produzir uma sequência de bits de comprimento fixo na forma de um hash. Estas funções garantem a integridade dos dados. A rede Bitcoin usa Algoritmos de Hash Seguro (SHA), como o SHA-256. Uma propriedade importante dos hashes é que se um único bit de dados de entrada for alterado, a saída muda por completo, o que facilita a detecção de pequenas alterações em arquivos de texto grandes, por exemplo. Como você pode ver no exemplo abaixo[^5], um hash totalmente diferente é gerado quando mudamos apenas um símbolo. Isto é baseado no "efeito avalanche", e é útil para fornecer facilmente a integridade dos dados. Um string completamente diferente resulta do hash.
 
-~
 
-Hash da frase 
 
-** Como comprar bitcoin?**
+> Hash da frase 
+> ** > Como comprar bitcoin?**
+> 7aad18ae046a7d61e4ac036e5a4c80e219a82afbe512eb68cc2af9023bd58b16 
 
-7aad18ae046a7d61e4ac036e5a4c80e219a82afbe512eb68cc2af9023bd58b16 
+> Hash da frase  
+> **Como comprar bitcoin**
+> ce30373bb1abc6569b1b0c44b4dccb88804ae4dfd6810b28b68bd5d390ebd897 
 
-~
-
-Hash da frase  
-
-**Como comprar bitcoin**
-
-ce30373bb1abc6569b1b0c44b4dccb88804ae4dfd6810b28b68bd5d390ebd897 
-
-~ 
-
- Hashing do Hash da frase ** Como comprar bitcoin**
-produz:
-
-c7937d9e01560029b6584395dc96a2f219f22b8c91afe74fdc806a663bbc4efc
-
-~
+ > Hashing do Hash da frase ** > Como comprar bitcoin**
+> produz:
+> c7937d9e01560029b6584395dc96a2f219f22b8c91afe74fdc806a663bbc4efc
 
 
 O efeito avalanche descreve o comportamento de uma função matemática onde mesmo uma ligeira alteração numa cadeia de entrada deve causar uma mudança drástica no valor do hash resultante. Isto significa que se alguém adicionar apenas uma palavra, ou mesmo uma vírgula, a um documento de várias centenas de páginas, o hash desse documento irá mudar. O valor de hash de um documento pode, portanto, servir como um gêmeo criptográfico do documento, e é por isso que ele é frequentemente referido como "impressão digital". Como resultado disso, não é necessário encriptar o documento inteiro com a chave privada do remetente, pois isso consome tempo, largura de banda e dinheiro. Em vez disso, é possível calcular o valor do hash do documento.
@@ -81,7 +62,7 @@ O efeito avalanche descreve o comportamento de uma função matemática onde mes
 O Hashing na rede Bitcoin faz parte dos seguintes processos: (i) codificação de endereços de carteiras; (ii) codificação de transacções entre carteiras; (iii) verificação e validação dos saldos de contas de carteiras; e para o mecanismo de consenso (iv) Proof-of-Work.
 
 
-### Carteiras e Assinaturas Digitais {#carteiras-e-assinaturas-digitais}
+## Carteiras e Assinaturas Digitais {#carteiras-e-assinaturas-digitais}
 
 Uma carteira de Blockchain (wallet) é um software que armazena a sua chave privada, chave pública e endereço de blockchain, e que se comunica com a rede blockchain. Este software de carteira pode correr num computador ou num telemóvel (como[ “Bitcoin Core](https://bitcoin.org/de/download)”,[ “Electrum](https://electrum.org/#home)”) ou num dispositivo de hardware dedicado (como[ ](https://trezor.io/)"[Trezor](https://trezor.io/)" ou[ ](https://www.ledger.com/)"[Ledger](https://www.ledger.com/)"). O software de carteira permite a autenticação do utilizador e a gestão de tokens. Com um software de carteira é possível enviar tokens e inspecionar os recibos de tokens que foram enviados para si. Cada vez que você envia tokens bitcoin, você precisa usar uma carteira para assinar a transacção com a sua chave privada. Subsequentemente, o seu saldo pessoal de tokens é ajustado em todas as cópias do livro razão, que é distribuído através da rede de computadores P2P.
 
@@ -101,9 +82,9 @@ Ao contrário da crença popular, uma carteira Blockchain não armazena nenhum t
 
 Existem dois tipos diferentes de carteira, carteira de custódia e carteira não-custodial:
 
-<span style="text-decoration:underline;">Carteiras controladas pelo utilizador</span> oferecem controlo pessoal sobre os tokens de cada um. As chaves privadas estão sob a custódia e responsabilidade exclusiva dos utilizadores e as transacções são assinadas directamente dos dispositivos dos utilizadores. Com carteiras controladas pelo utilizador, no entanto, o utilizador torna-se num ponto único de falha em caso de perda ou roubo das suas chaves.
+**<span style="text-decoration:underline;">Carteiras controladas pelo utilizador</span>** oferecem controlo pessoal sobre os tokens de cada um. As chaves privadas estão sob a custódia e responsabilidade exclusiva dos utilizadores e as transacções são assinadas directamente dos dispositivos dos utilizadores. Com carteiras controladas pelo utilizador, no entanto, o utilizador torna-se num ponto único de falha em caso de perda ou roubo das suas chaves.
 
-<span style="text-decoration:underline;">As carteiras hospedadas</span> são serviços de custódia online, oferecidos pelas “_exchanges_”, onde o provedor de serviços gere a carteira de alguém nos seus servidores. Na maioria dos casos, as chaves privadas relacionadas com a carteira são também geridas por esses intermediários. O software da carteira replica a chave privada do utilizador de tal forma que um terceiro pode submeter transacções em nome do utilizador. Muitas pessoas, portanto, preferem hospedar os seus tokens em exchanges online e delegar a responsabilidade de gestão das chaves a essas instituições confiáveis. Similar aos bancos de hoje, esses serviços de troca de tokens actuam como custodiantes dos fundos do utilizador (leia mais: Parte 3 - Trocas de Tokens).
+**<span style="text-decoration:underline;">As carteiras hospedadas</span>** são serviços de custódia online, oferecidos pelas “_exchanges_”, onde o provedor de serviços gere a carteira de alguém nos seus servidores. Na maioria dos casos, as chaves privadas relacionadas com a carteira são também geridas por esses intermediários. O software da carteira replica a chave privada do utilizador de tal forma que um terceiro pode submeter transacções em nome do utilizador. Muitas pessoas, portanto, preferem hospedar os seus tokens em exchanges online e delegar a responsabilidade de gestão das chaves a essas instituições confiáveis. Similar aos bancos de hoje, esses serviços de troca de tokens actuam como custodiantes dos fundos do utilizador (leia mais: Parte 3 - Trocas de Tokens).
 
 Uma solução mais autónoma para o problema da perda das suas chaves privadas poderia ser as chamadas "soluções de recuperação de chaves sociais", onde pode nomear um conjunto de amigos, familiares ou instituições de confiança para confirmar a sua identidade e permitir a recuperação de chaves num processo com várias assinaturas. Em tal configuração, você poderia, por exemplo, nomear cinco pessoas de confiança que poderiam ser contactadas em caso de perda da sua chave particular. Três em cada cinco pessoas poderiam ser definidas para assinar com suas chaves privadas para recuperar a sua chave privada. Desta forma, você define em quem confia, sem fazer de si mesmo um ponto único de falha. No entanto, se estas pessoas se conhecerem, podem conspirar ou ser subornadas para conspirar contra si. A fim de permitir uma verdadeira economia de tokens P2P, onde as pessoas podem enviar e receber tokens de carteiras para carteiras, sem a necessidade de terceiros de confiança, vamos precisar de melhores soluções de gestão de carteiras, onde o indivíduo é soberano dos seus tokens, sem descurar altos níveis de segurança e usabilidade. Uma solução menos sofisticada para a recuperação de chaves seria criar automaticamente um backup num serviço de nuvem, como o Google Drive. Embora isto não seja de todo aconselhável, por razões de conveniência, parece ter-se tornado uma tendência com algumas trocas de tokens, como a "[Coinbase](https://www.coinbase.com/)".
 
@@ -115,7 +96,7 @@ Assinaturas em anel, assinaturas colectivas e "_Shamir's Secret Sharing_"[^7] s�
 ![DigitalSignatures BlockchainWallets](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/03_DigitalSignatures_BlockchainWallets%20(PT).png)
 ***
 
-### O Envio dos Tokens
+## O Envio dos Tokens
 
 Se Alice quiser enviar tokens Bitcoin para Bob, ela vai usar um software de carteira para se autenticar, especificar a quantidade que ela quer enviar e indicar o endereço do Bob. O software de carteira dela transmite a transacção para todos os computadores da rede. Todos os computadores da rede podem agora verificar se a transacção é válida, de acordo com as regras da rede. Os passos são os seguintes:
 
@@ -133,6 +114,8 @@ Se Alice quiser enviar tokens Bitcoin para Bob, ela vai usar um software de cart
 
 * Todos os nós da rede irão alterar a sua ledger de acordo com a criação do próximo bloco, para que Bob seja agora dono dos fundos que Alice lhe enviou. Esta transacção torna-se parte do estado universal da rede Bitcoin e é resistente à adulteração. A informação na ledger pode ser alterada, mas a custos proibitivamente elevados (leia mais sobre quanto custa no próximo capítulo). 
 
+***
+
 
 ### Resumo do Capítulo
 
@@ -144,8 +127,9 @@ A criptografia de chave pública é utilizada para provar a identidade de uma pe
 ~  \
 À semelhança de uma assinatura manuscrita, uma assinatura digital é utilizada para verificar que alguém é quem diz ser. Em Bitcoin e outras Blockchains, as assinaturas digitais são funções matemáticas que fazem referência a um endereço de carteira específico que gere os seus tokens numa Blockchain. \
 ~  \
-Uma função hash é um algoritmo matemático que pode usar qualquer tipo de entrada, como um string, um arquivo de texto, ou um arquivo de imagem, e traduzi-lo para um string de saída de tamanho fixo chamado hash. É uma função unidirecional, o que significa que a única maneira de recriar os dados de entrada originais (mensagem) do hash é tentar todas as variações possíveis para ver se elas produzem uma correspondência. Embora isso seja possível, é demorado e, portanto, caro. \
-~ 
+Uma função hash é um algoritmo matemático que pode usar qualquer tipo de entrada, como um string, um arquivo de texto, ou um arquivo de imagem, e traduzi-lo para um string de saída de tamanho fixo chamado hash. É uma função unidirecional, o que significa que a única maneira de recriar os dados de entrada originais (mensagem) do hash é tentar todas as variações possíveis para ver se elas produzem uma correspondência. Embora isso seja possível, é demorado e, portanto, caro.
+
+***
 
 ### Referências do Capítulo & Leitura Adicional
 * Alonso, Kurt M.: “Zero to Monero: First Edition a technical guide to a private digital currency; for beginners, amateurs, and experts”, June 26, 2018 (v1.0.0): https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf
@@ -190,6 +174,8 @@ Uma função hash é um algoritmo matemático que pode usar qualquer tipo de ent
 * Mimblewimble: https://github.com/mimblewimble/grin/blob/master/doc/intro.md
 * Trezor: https://trezor.io/
 * Zcash: https://z.cash/
+
+***
 
 ### Notas de rodapé
 
