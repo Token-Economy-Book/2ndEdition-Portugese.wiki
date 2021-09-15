@@ -1,6 +1,4 @@
-_**Se assumirmos que a WWW revolucionou a informação, e que a Web2 revolucionou as interacções, a Web3 tem o potencial de revolucionar os acordos e as trocas de valor. A Web3 altera as estruturas de dados na infraestrutura da Internet, introduzindo uma camada de Estado universal, muitas vezes, incentivando os actores de rede com um token. A espinha dorsal desta Web3 é representada por uma série de redes blockchain ou ledgers distribuídas  similares.**_
-
-~
+> _**Se assumirmos que a WWW revolucionou a informação, e que a Web2 revolucionou as interacções, a Web3 tem o potencial de revolucionar os acordos e as trocas de valor. A Web3 altera as estruturas de dados na infraestrutura da Internet, introduzindo uma camada de Estado universal, muitas vezes, incentivando os actores de rede com um token. A espinha dorsal desta Web3 é representada por uma série de redes blockchain ou ledgers distribuídas  similares.**_
 
 A Internet que temos hoje está avariada. Não controlamos os nossos dados, nem temos uma camada nativa de compensação de valores. Trinta anos após a adopção em massa da Internet, as nossas arquiteturas de dados ainda são baseadas no conceito do computador autónomo, onde os dados são armazenados e geridos centralmente num servidor e enviados ou recuperados por um cliente. Cada vez que interagimos através da Internet, cópias dos nossos dados são enviados para o servidor de um fornecedor de serviços, e cada vez que isso acontece, perdemos o controlo sobre os nossos dados. Como resultado, e mesmo que vivamos num mundo cada vez mais conectado, os nossos dados são armazenados essencialmente de forma centralizada: em servidores locais ou remotos, nos nossos computadores pessoais, dispositivos móveis, flash drives, e cada vez mais também em nossos relógios, carros, TVs, ou frigoríficos. Isto levanta questões de confiança. Posso confiar nas pessoas e instituições que armazenam e gerem os meus dados contra qualquer forma de corrupção - interna ou externamente -, de propósito ou por acidente? Estruturas centralizadas de dados não só levantam questões de segurança, privacidade e controlo de dados pessoais, mas também produzem muitas ineficiências ao longo da cadeia de fornecimento de bens e serviços.
 
@@ -20,7 +18,7 @@ Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de b
 ***
 
 
-### Blockchain: Um Protocolo de Estado
+## Blockchain: Um Protocolo de Estado
 
 A Internet que usamos está sem Estado. Não tem um mecanismo nativo para transferir o que a ciência da computação se refere como "Estado". Estado refere-se a informação, ou o status de "quem é quem?"; "Quem detém o quê?" e "quem tem o direito de fazer o quê?" numa rede. A capacidade de transferir valor facilmente e P2P é essencial para mercados eficientes, e "estado" é uma propriedade chave para gerir e transferir valores. Na Web3, os valores são representados por símbolos criptograficamente seguros.
 
@@ -35,7 +33,7 @@ A rede Bitcoin introduziu um mecanismo para que cada nó da rede possa enviar e 
 As redes Blockchain, tal como a rede Bitcoin, são apenas a espinha dorsal, e o ponto de partida, mas não o único bloco de construção nesta nova Web descentralizada. A arquitectura Web3 alavanca o estado universal mantido colectivamente para a computação descentralizada. Aplicações descentralizadas podem gerir alguns ou todos os seus conteúdos e lógica através de uma rede blockchain ou outra ledger de registos distribuídos. Mas outros protocolos também são necessários. Muitos desenvolvedores começaram a construir redes de blockchain alternativas, bem como protocolos complementares para o Web3.
 
 
-### Outros Protocolos Web3
+## Outros Protocolos Web3
 
 Blockchain não é a única tecnologia necessária para descentralizar a Web. Uma infinidade de outros protocolos são necessários para criar uma aplicação descentralizada. No entanto, o termo "blockchain" parece ser usado como um sinónimo para muitos protocolos Web3[^1] ou a própria Web3, pelo menos para alguns jornalistas e público em geral. Além da computação, precisamos de armazenamento de ficheiros, mensagens, identidades, acesso a dados externos (oráculos) e muitos outros serviços descentralizados. Uma rede blockchain é simplesmente o processador para aplicações descentralizadas que operam no topo da Web3. Ela funciona como uma máquina de contabilidade distribuída registando todas as transacções de tokens e executando computação.
 
@@ -52,7 +50,7 @@ Pese embora as arquiteturas descentralizadas serem mais resistentes do que seus 
 ***
 
 
-### Aplicações Descentralizadas na Web3
+## Aplicações Descentralizadas na Web3
 
 Ao contrário de aplicações centralizadas que funcionam num único computador, aplicações descentralizadas funcionam numa rede P2P de computadores. Elas existem desde o advento das redes P2P e não precisam necessariamente de correr em cima de uma rede blockchain. "Tor", "BitTorrent”, "Popcorn Time" e "BitMessage," são exemplos de aplicações descentralizadas que são executados numa rede P2P, e não numa rede blockchain, que é um tipo específico de rede P2P (leia mais: Anexo - Origens da Bitcoin e Web3).
 
@@ -78,6 +76,8 @@ Ao contrário das aplicações centralizadas que funcionam num único computador
 Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele usa as mesmas tecnologias para renderizar uma página web ou um aplicativo móvel (como HTML, CSS, Javascript), mas comunica-se com uma rede blockchain em vez de um servidor e, no caso de redes de contractos inteligentes, através dos chamados “smart contracts”. A carteira também gerencia o par de chaves público-privadas e o endereço blockchain, para fornecer uma identidade única para os nós da rede e permitir que eles interajam com a rede. \
 ~ 
 
+
+***
 
 ### Referências do Capítulo & Leitura Adicional
 * Benet, Juan: “IPFS - Content Addressed, Versioned, P2P File System (DRAFT 3),” retrieved, Sept 10, 2018: https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf
@@ -109,6 +109,8 @@ Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele u
 * Storj: https://storj.io
 * Swarm: https://swarm-guide.readthedocs.io/en/latest/
 
+
+***
 
 ### Notas de rodapé
 
