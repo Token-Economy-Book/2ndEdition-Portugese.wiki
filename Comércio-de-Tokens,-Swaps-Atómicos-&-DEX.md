@@ -16,7 +16,7 @@ As exchanges centralizadas muitas vezes não dão aos seus clientes controlo tot
 A interoperabilidade geral da blockchain é uma solução para o problema da centralização, que está actualmente a ser abordada por projectos como[ "Cosmos"](https://cosmos.network/),[ "Polkadot"](https://polkadot.network/), "[Wanchain](http://www.wanchain.org/)", "[Chainlink](http://www.chain.link/)", "[Arc](http://www.arcblock.io/)", "[Aion](http://www.aionconnect.com/)", e "[AVA](http://www.avalabs.org/)". Os swaps atómicos são outra solução, com viabilidade mais imediata.
 
 
-### Swaps Atómicos
+## Swaps Atómicos
 
 Os swaps atómicos permitem a negociação P2P em cross-chain e podem ser executados directamente entre redes blockchain separadas, carteira a carteira, sem recurso a um intermediário de confiança, como uma exchange. Usam um tipo de contracto inteligente chamado de _Hash Time-Locked Contract_ (HTLC) para assegurar a transacção token, certificando-se de que ambas as partes da transacção token preenchem os requisitos. Os HTLCs são similares aos _state channels_ que lidam com liquidação de pagamentos _off-chain_ através de contracto inteligente (leia mais: Anexo - Soluções de Escalabilidade). Os utilizadores permanecem em total controlo das suas chaves privadas, e logo, dos seus tokens, ao realizar tal transacção.
 
@@ -30,7 +30,7 @@ Apesar dos swaps atómicos permitirem a troca de tokens P2P, eles não resolvem 
 ![Atomic Swaps](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/24_AtomicSwaps%20(PT).png)
 ***
 
-**Exchanges Descentralizadas** 
+## Exchanges Descentralizadas
 
 As Exchanges Descentralizadas (DEX) são aplicações descentralizadas executadas numa ledger distribuída para permitir que os utilizadores negociem tokens sem a necessidade de uma instituição para compensar as liquidações. A negociação é liquidada directamente pelas ledgers (_on-chain_) e pode potencialmente mitigar muitos desafios das exchanges centralizadas. Uma exchange totalmente descentralizada faria uso de swaps atómicos, ou métodos similares, com uma camada de transparência adicional que permite a negociação entre dois proprietários aleatórios de tokens que não se conhecem, possam viver em países diferentes e que não saibam como se encontrar fisicamente um ao outro. As exchanges descentralizadas existentes oferecem vários níveis de descentralização, muitas vezes funcionando numa infraestrutura parcialmente centralizada, e não oferecendo swaps de carteira para carteira. Exemplos actuais são[ "Komodo"](https://komodoplatform.com/),[ "WavesDex"](https://wavesplatform.com/products-exchange), "[OasisDex"](https://developer.makerdao.com/oasis/),[ "Radar Relay](https://radarrelay.com/)", "BarterDex["](https://bisq.network/), "[Bisq](https://bisq.network/)", "StellarDex", e[ "EtherDelta](https://etherdelta.com/)".
 
@@ -38,6 +38,8 @@ A maioria das exchanges autoproclamadas descentralizadas não são totalmente de
 
 Para que as exchanges descentralizadas alcancem a adopção generalizada, ainda nos faltam os efeitos de rede necessários. Esses efeitos de rede dependem de quando e como a interoperabilidade geral da ledger será resolvida, incluindo swaps atómicos cross-chain resilientes, padrões de interoperabilidade ou soluções _piggyback_ como o token[ "Pantos".](https://pantos.io/) Além disso, os activos correntes, incluindo moedas "fiat", precisam ser tokenizados para catalisar os efeitos de rede necessários. As exchanges descentralizadas provavelmente tornar-se-ão uma realidade se e quando as transacções diárias forem predominantemente liquidadas usando tokens criptográficas e ledgers distribuídas. Provavelmente precisaremos de uma malha de exchanges interconectadas para ter profundidade de mercado suficiente para o uso global e generalizado de exchanges de tokens P2P.  
 
+
+***
 
 
 ### Resumo do capítulo 
