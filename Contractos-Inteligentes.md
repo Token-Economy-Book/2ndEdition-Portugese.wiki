@@ -1,5 +1,5 @@
-_**Um _contracto_ inteligente é um _programa_ de software que é processado _num registo _distribuído. É uma ferramenta de ge_stão_ de direitos que pode formalizar e executar acordos entre participantes não confiáveis ​​pela Internet e vem com conformidade e control_o_ embutidos. _Os contracto_s inteligentes podem reduzir os custos de formalização e aplicação de um acordo simples entre duas partes, o estatuto de uma organização ou para criar diferentes tipos de tokens.**_
-~
+> _**Um _contracto_ inteligente é um _programa_ de software que é processado _num registo _distribuído. É uma ferramenta de ge_stão_ de direitos que pode formalizar e executar acordos entre participantes não confiáveis ​​pela Internet e vem com conformidade e control_o_ embutidos. _Os contracto_s inteligentes podem reduzir os custos de formalização e aplicação de um acordo simples entre duas partes, o estatuto de uma organização ou para criar diferentes tipos de tokens.**_
+
 
 Faria um contracto com alguém que nunca conheceu e, consequentemente, não conhece e não confia? Investiria numa pequena empresa num país estrangeiro? Aceitaria emprestar dinheiro a um estranho, como um agricultor na Guatemala, um professor na China ou um operador de caixa no Reino Unido? Ou estabeleceria um contracto legal para uma compra de 1 euro na Internet para comprar uma música de determinado artista? A resposta a todos os casos mencionados acima é provavelmente não, pois o custo de estabelecer o contracto legal necessário para garantir a sua transacção é muito alto. Como alternativa, pode usar intermediários confiáveis ​​para liquidar esses contractos, pagando-lhes taxas de liquidação pelos seus serviços. Os modelos de negócios de muitos gigantes da tecnologia Web2 como Amazon, eBay, Airbnb e Uber resultam da falta de uma camada de liquidação de valor nativa confiável e de sistemas de identidade centrados no utilizador. Os contractos inteligentes em combinação com sistemas de identidade centrados no utilizador podem fornecer uma solução para ambos os problemas. Estes podem formalizar as relações entre pessoas e instituições e os activos que possuem, totalmente P2P (Peer-to-Peer), sem a necessidade de intermediários de confiança.
 
@@ -21,7 +21,7 @@ O próprio termo "contracto inteligente" é um pouco infeliz, uma vez que os con
 Além disso, a segurança contratual inteligente é ainda uma questão que precisa de ser resolvida a um nível técnico. É necessário implementar cláusulas contratuais mais sofisticadas para tornar os contractos inteligentes em conformidade com os contractos legais, incluindo mecanismos descentralizados de resolução de litígios. Embora tais desenvolvimentos possam levar mais tempo a amadurecer, algumas soluções interessantes de resolução de disputas já estão em desenvolvimento, cujos exemplos são "[Kleros](https://kleros.io/)," "[Openlaw](https://openlaw.io/)," ou "[Jur](https://jur.io/)". Veremos provavelmente uma fusão de contractos legais e contractos inteligentes a emergir nos próximos anos. Na altura da redacção deste livro, as melhores práticas ainda são raras e exigirão um processo de aprendizagem colectiva. A tecnologia ainda é incipiente, e as normas legais precisam de ser adoptadas. 
 
 
-### Casos Práticos na Indústria
+## Casos Práticos na Indústria
 
 Os casos de utilização de contractos inteligentes variam de simples a complexos. Podem ser utilizados para transacções económicas simples como o envio de dinheiro de A para B. Os contractos inteligentes também podem ser utilizados para registar qualquer tipo de propriedade e direitos de propriedade, como registos de propriedade e propriedade intelectual, ou para gerir o controlo de acesso inteligente para a economia de partilha. Podem ser encontrados casos de utilização na banca, seguros, energia, governo electrónico, telecomunicações, indústria musical e cinematográfica, artes plásticas, mobilidade, educação, e muito mais. Cada acordo, processo, tarefa, ou pagamento pode ser gerido colectivamente. Muitos intermediários tradicionais, como advogados, corretores, e banqueiros, ou administradores públicos, e plataformas na Internet podem já não ser necessários, ou pelo menos alguns dos seus serviços podem tornar-se obsoletos: Os automóveis poderiam utilizar contractos inteligentes para pagar as suas próprias contas ao abastecer-se na estação de serviço, ou ao carregar num poste de carregamento eléctrico. As facturas poderiam ser liquidadas à chegada de um carregamento de produtos. Os certificados de ações inteligentes sob a forma de valores mobiliários tokenizados poderiam ser programados para realizar o pagamento automático de dividendos (ler mais: Parte 4 - Tokens de Activos & Propriedade Fraccionária).
 
@@ -38,33 +38,33 @@ Contractos inteligentes e livros-razão distribuídos poderiam também ser um ca
 Os contractos inteligentes podem ainda ser utilizados para criar e gerir tokens criptográficos que podem representar qualquer bem ou direito de acesso e até incentivar o comportamento. Os tokens podem emergir como uma das aplicações mais importantes dos contractos inteligentes, revolucionando potencialmente a gestão de bens tal como a conhecemos. É por este motivo que as duas últimas partes deste livro são inteiramente dedicadas ao tema dos tokens.
 
 
-### Oráculos
+## Oráculos
 
 As redes em blockchain e os contractos inteligentes não podem aceder a dados provenientes do exterior da sua rede. Para saber o que fazer, um contracto inteligente necessita frequentemente de acesso a informação do mundo exterior que seja relevante para o acordo contratual, sob a forma de alimentação de dados, também referida como "oráculos". Estes oráculos são serviços que alimentam o contracto inteligente com informações externas que podem desencadear ações pré-definidas do contracto inteligente, que por sua vez induzem alterações de estado da ledger. Estes dados externos provêm quer de software (aplicação de Big Data) quer de hardware (Internet das Coisas).
 
-~ \
-Oráculos de Software: \
-Tratam de dados de informação provenientes de fontes online, tais como temperatura, preços de stocks ou mercadorias, horários de chegada de voos ou comboios, etc. \
-~ \
-Oráculos de Hardware: \
-Alguns contractos inteligentes necessitam de informação diretamente do mundo físico, por exemplo, um carro que atravessa uma barreira onde os sensores de movimento devem detectar o veículo e enviar os dados para um contracto inteligente, ou sensores RFID na indústria da cadeia de fornecimento. \
-~  \
- Oráculos de entrada: \
-Fornecem dados do mundo externo. \
-~ \
- Oráculos de saída: \
-Fornecem contractos inteligentes com a capacidade de enviar dados para o mundo exterior. \
-~  \
-Oráculos baseados no consenso: \
-Obtêm os seus dados de consensos humanos e mercados de previsão como "Augur" ou "Gnosis". Contudo, a utilização de apenas uma fonte de informação pode não ser fiável, uma vez que os mercados podem ser manipulados; sistemas de classificação para oráculos podem ser necessários. Uma combinação de diferentes serviços de oráculos poderia aumentar ainda mais a fiabilidade dos dados se, por exemplo, três em cada cinco oráculos pudessem determinar o resultado de um evento \
-~
+
+> **Oráculos de Software: **
+> Tratam de dados de informação provenientes de fontes online, tais como temperatura, preços de stocks ou mercadorias, horários de chegada de voos ou comboios, etc. 
+
+> **Oráculos de Hardware: **
+> Alguns contractos inteligentes necessitam de informação diretamente do mundo físico, por exemplo, um carro que atravessa uma barreira onde os sensores de movimento devem detectar o veículo e enviar os dados para um contracto inteligente, ou sensores RFID na indústria da cadeia de fornecimento. 
+
+> **Oráculos de entrada: **
+> Fornecem dados do mundo externo. 
+
+> **Oráculos de saída: **
+> Fornecem contractos inteligentes com a capacidade de enviar dados para o mundo exterior. 
+
+> **Oráculos baseados no consenso: **
+> Obtêm os seus dados de consensos humanos e mercados de previsão como "Augur" ou "Gnosis". Contudo, a utilização de apenas uma fonte de informação pode não ser fiável, uma vez que os mercados podem ser manipulados; sistemas de classificação para oráculos podem ser necessários. Uma combinação de diferentes serviços de oráculos poderia aumentar ainda mais a fiabilidade dos dados se, por exemplo, três em cada cinco oráculos pudessem determinar o resultado de um evento 
+
 
 O principal desafio em relação aos oráculos é que as pessoas precisam de confiar nestas fontes externas de informação, sejam elas provenientes de um website ou de um sensor. Uma vez que os oráculos são serviços de terceiros que não fazem parte do mecanismo de consenso da blockchain, estes não estão sujeitos aos mecanismos de segurança subjacentes que esta infraestrutura pública proporciona. Poder-se-ia replicar "ataques de homem no meio" entre contractos e oráculos. A garantia de robustez deste "segundo nível" é da maior importância. Diferentes ferramentas criptográficas e técnicas informáticas de confiança podem ser utilizadas como forma de resolver estas questões. Se a segurança do oráculo não for adequadamente fornecida, será uma barreira para a implementação de contractos inteligentes generalizados.
 
 É importante notar que um contracto inteligente não espera que os dados de uma fonte externa fluam para o sistema. O contracto tem de ser invocado, o que significa que se tem de gastar recursos da rede para chamar dados do mundo exterior. Isto induz os custos de transacção da rede. No caso do Ethereum, este seria o custo do "Gás".
 
 
-### O caso prático da compra de um carro em segunda mão
+## O caso prático da compra de um carro em segunda mão
 
 Se duas pessoas, digamos Alice e Bob, não se conhecem e não se confiam entre si, normalmente precisariam de um terceiro de confiança que servisse de intermediário para verificar as transacções e fazê-las cumprir. Com contractos inteligentes e redes de blockchain, já não precisam desses intermediários de confiança para a compensação ou liquidação das suas transacções. Tomando o exemplo da compra e venda de um carro usado: Se a Alice quer comprar hoje um carro ao Bob, é necessário que uma série de terceiros de confiança verifiquem e autentiquem o negócio. O processo difere de país para país, mas envolve sempre pelo menos um, mas normalmente mais, terceiros de confiança: autoridade de registo automóvel, em combinação com um notário e/ou companhia de seguros. Pode ser um processo complicado e moroso, incluindo as taxas daí resultantes. Se e quando todas as autoridades e empresas envolvidas utilizarem registos distribuídos, um contracto inteligente poderá ser utilizado para formalizar todas as regras de uma venda de automóvel válida, incluindo a liquidação de serviços adicionais como a compra de uma apólice de seguro automóvel. Se a Alice quisesse comprar o carro ao Bob utilizando contractos inteligentes, o processo poderia potencialmente assemelhar-se a este:
 
@@ -93,7 +93,7 @@ A segurança contratual inteligente é uma questão importante para a adopção 
 Como indicado acima, muitos dos casos de utilização de contractos inteligentes só serão possíveis interagindo com outras tecnologias como as grandes aplicações de Big Data e a "Internet das Coisas". Tal interação de tecnologias pode preparar o caminho para produtos, serviços e classes de bens completamente novos ao longo das próximas décadas. No entanto, muitas questões sociopolíticas podem também surgir. Uma vez que todos os objectos tenham sido etiquetados com um único endereço de blockchain (identidade), e possam portanto ser referenciados de forma única numa rede de blockchain, e se forem controlados por mais ou menos software de inteligência, estes dispositivos podem tornar-se agentes económicos autónomos numa economia homem-máquina. Contudo, as questões de (i) se e como iremos transferir o mandato dos humanos para as máquinas, (ii) que implicações sociopolíticas tais desenvolvimentos poderiam ter, e (iii) como queremos moldar tais fenómenos como uma sociedade, precisam de ser discutidas publicamente antes de conceber tais sistemas.
 
 
-### Historia dos Contractos Inteligentes
+## Historia dos Contractos Inteligentes
 
 Embora o termo "contracto inteligente" se tenha tornado mais corrente desde o advento do primeiro Bitcoin e depois do Ethereum, este foi cunhado pela primeira vez por Nick Szabo em 1996, precedendo assim o desenvolvimento de redes de blockchain. Foi nos primeiros tempos da Web que Szabo salientou que a revolução digital não só criaria novas instituições, como também poderia formalizar as relações económicas e sociais. Isso foi vinte anos antes da Ethereum ver a luz do dia e criou um renascimento deste termo. Szabo justificou o termo "inteligente" com a funcionalidade que advém do facto dos contratos inteligentes serem automaticamente verificados e executados: um registo digital de transacções que executa automaticamente os termos de um acordo com o objectivo de cumprir os termos contratuais acordados. Gestão automática das relações e obrigações de todas as partes envolvidas, puramente com código informático.
 
@@ -108,6 +108,8 @@ Szabo visionou um emaranhado de diferentes campos científicos a fim de formaliz
 Desde o advento do projecto Ethereum, o termo "contracto inteligente" tem experimentado um renascimento. Ethereum dissociou o conceito de programação de contractos inteligentes da blockchain subjacente ao processamento dos acordos. Ao contrário da Bitcoin, o protocolo Ethereum visa proporcionar uma infraestrutura de economia de custos onde se pode criar qualquer tipo de contracto inteligente com apenas algumas linhas de código. Ethereum inspirou muitos mais projectos a trabalhar em redes de cadeias de blockchain de contractos inteligentes semelhantes, tais como "[EOS](https://eos.io/)," "[Cardano](https://www.cardano.org/en/home/)," ou "[Waves](https://wavesplatform.com/)," todos eles com diferentes graus de maturidade técnica, escalabilidade, segurança de rede e frequentemente utilizam diferentes linguagens na elaboração de contractos inteligentes.
 
 
+***
+
 ### Resumo do Capítulo
 Um contracto inteligente é uma peça de software que é processada através de uma ledger  distribuída. É uma ferramenta de gestão de direitos que pode formalizar e executar acordos entre participantes não confiáveis através da Internet, e vem com conformidade e controlo incorporados. \
 ~ \
@@ -121,6 +123,8 @@ Os contractos inteligentes têm o potencial de ser disruptivo para muitas indús
 ~ \
 Os oráculos fornecem os dados externos necessários para o contracto inteligente e desencadeiam execuções de contractos inteligentes quando condições pré-definidas são cumpridas. Oráculos são serviços que encontram e verificam ocorrências do mundo real e submetem esta informação a um contracto inteligente, desencadeando automaticamente alterações de estado na blockchain. A principal tarefa dos oráculos é fornecer estes valores ao contracto inteligente de uma forma segura e de confiança. Estes fluxos de dados provêm quer de software (aplicações de Big Data) quer de hardware (Internet das Coisas). \
 ~
+
+***
 
 ### Referências do Capítulo & Leitura Adicional
 * Blocher, Walter; “The next big thing: Blockchain – Bitcoin –Smart Contracts,”, AnwBl 2016, S. 615; 2016
@@ -149,6 +153,8 @@ Os oráculos fornecem os dados externos necessários para o contracto inteligent
 * Jur: https://jur.io/
 * Terra0: https://terra0.org/
 * Waves: https://wavesplatform.com/
+
+***
 
 ### Notas de rodapé
 [^1]: O desafio com micropagamentos hoje em dia é que a taxa cobrada por fornecedores de pagamentos de terceiros é mais elevada do que o próprio micropagamento.
